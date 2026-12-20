@@ -1,0 +1,180 @@
+{
+  "self_build": {
+    "title": "Sizin için yapıldı",
+    "loading": "Oluşturulanlar yükleniyor…",
+    "status": {
+      "running": "İzleniyor",
+      "paused": "Duraklatıldı",
+      "silent": "Öğreniyor",
+      "stopped": "Durduruldu"
+    },
+    "pause": "Oluşturmayı duraklat",
+    "resume": "Oluşturmayı sürdür",
+    "pause_hint": "Fark etmeyi, oluşturmayı ve denemeleri sonuçlandırmayı durdurur. Şimdiye kadar oluşturulan her şey olduğu gibi kalır.",
+    "settings": "Ayarlar",
+    "stop_all": "Tüm ajanları durdur",
+    "stop_all_hint": "Çalışan her ajanı, görevi ve rutini aynı anda durdurur ve oluşturmayı duraklatır.",
+    "stop_confirm_title": "Her ajan şimdi durdurulsun mu?",
+    "stop_confirm_body": "Çalışan sohbetler, görevler ve rutinler hemen durur, oluşturma da duraklar. Hiçbir şey silinmez.",
+    "cancel": "İptal",
+    "notes": {
+      "release": "Sürüm"
+    },
+    "digest": {
+      "label": "Dünden beri",
+      "built": "{count} oluşturuldu",
+      "kept": "{count} tutuldu",
+      "archived": "{count} arşivlendi",
+      "undone": "{count} geri alındı",
+      "live": "Şu anda {count} canlı",
+      "nothing": "Yeni bir şey yok."
+    },
+    "shelf": {
+      "kept": "Tutuldu",
+      "kept_hint": "Yerini hak etti. Hâlâ geri alınabilir.",
+      "past": "Arşivlendi",
+      "live": "Etkin",
+      "live_hint": "Denemede ve etiketli. Geri al onu tamamen kaldırır."
+    },
+    "show_past": "{count} göster",
+    "hide_past": "Gizle",
+    "kind": {
+      "memory": "Bellek",
+      "skill": "Beceri",
+      "routine": "Rutin",
+      "agent": "Ajan",
+      "code": "Kod değişikliği"
+    },
+    "state": {
+      "proposed": "Önerildi",
+      "building": "Bina",
+      "proving": "Kontrol ediliyor",
+      "trial": "Denemede",
+      "kept": "Tutuldu",
+      "archived": "Arşivlendi",
+      "undone": "Geri alındı",
+      "rejected": "Reddedildi",
+      "failed": "Başarısız"
+    },
+    "step": {
+      "proposed": "Fark edildi",
+      "building": "Oluşturuldu",
+      "proving": "Kontrol edildi",
+      "trial": "Deneme",
+      "kept": "Tutuldu"
+    },
+    "trial_progress": "Gün {days} / {dayLimit} · {uses} / {useLimit} kullanım",
+    "action": {
+      "undo": "Geri al"
+    },
+    "detail": {
+      "close": "Kapat",
+      "why": "Neden",
+      "noticed": "Neyi fark etti",
+      "noticed_empty": "Kayıtlı kanıt yok.",
+      "proof": "Nasıl kontrol edildi",
+      "proof_passed": "Geçti",
+      "proof_failed": "Geçmedi",
+      "proof_none": "Henüz kontrol edilmedi.",
+      "made": "Ne yaptı",
+      "made_none": "Henüz hiçbir şey yok.",
+      "open_link": "Aç",
+      "open_thread": "Kodlama yazışmasını aç",
+      "open_thread_title": "Kodlama ajanının Agentic IDE'de attığı her adımı okuyun",
+      "use": "Kullan",
+      "uses": "{count} kullanım",
+      "unused": "Henüz kullanılmadı.",
+      "cost": "Maliyet",
+      "cost_none": "Hiçbir şey faturalanmadı",
+      "tokens": "{count} token",
+      "history": "Geçmiş",
+      "note": "Not",
+      "opened": "açıldı",
+      "code_branch": "dal",
+      "code_pr": "pull request",
+      "code_draft": "taslak pull request"
+    },
+    "outcome": {
+      "used": "kullanıldı",
+      "accepted": "olduğu gibi kabul edildi",
+      "corrected": "düzeltildi",
+      "ignored": "yok sayıldı"
+    },
+    "error": {
+      "unavailable": "Oluşturma defteri çalışmıyor. Açmak için uygulamayı yeniden başlatın.",
+      "action": "Bu işe yaramadı: {detail}"
+    },
+    "hero": {
+      "silent_title": "{name} nasıl çalıştığınızı tanıyor.",
+      "running_title": "{name} tekrarları izliyor.",
+      "running_body": "Aynı şeyi farklı günlerde istediğinizde {name} bunu sizin üzerinizden alan en küçük yardımcıyı oluşturur, kontrol eder ve tek tıkla geri alma imkânıyla denemenize izin verir.",
+      "paused_title": "Oluşturma duraklatıldı.",
+      "paused_body": "{name} şu anda hiçbir şeyi fark etmiyor veya oluşturmuyor. Zaten oluşturduğu yardımcılar çalışmaya devam eder.",
+      "stopped_title": "Tüm ajanlar durduruldu.",
+      "stopped_body": "Rutinler, görevler ve oluşturma siz serbest bırakana kadar durur. Hiçbir şey silinmedi.",
+      "ring_day": "Gün {day} / {days}",
+      "ring_of_days": "/ {days} gün",
+      "ring_live_one": "{count} yardımcı çalışıyor",
+      "ring_live_other": "{count} yardımcı çalışıyor",
+      "ring_helper_one": "yardımcı",
+      "ring_helper_other": "yardımcı"
+    },
+    "kinds": {
+      "memory": "Anılar",
+      "skill": "Beceriler",
+      "routine": "Rutinler",
+      "agent": "Ajanlar",
+      "code": "Kod değişiklikleri"
+    },
+    "noticed": {
+      "title": "Fark edildi",
+      "hint": "Yalnızca kendiniz istedikleriniz sayılır.",
+      "empty": "Henüz tekrarlanan bir şey yok.",
+      "empty_hint": "Her zamanki gibi çalışmaya devam edin. {name} bu bilgisayarda sessizce sayar.",
+      "once_one": "Şimdiye kadar {count} istek bir kez not edildi.",
+      "once_other": "Şimdiye kadar {count} istek bir kez not edildi.",
+      "more": "{count} tekrar daha",
+      "times": "{count} kez istendi",
+      "days_one": "{count} günde",
+      "days_other": "{count} günde",
+      "quote_open": "“",
+      "quote_close": "”",
+      "progress": "{total} günden {count}",
+      "more_days_one": "{count} gün daha kaldı",
+      "more_days_other": "{count} gün daha kaldı",
+      "more_times_one": "{count} kez daha kaldı",
+      "more_times_other": "{count} kez daha kaldı",
+      "stage": {
+        "ready": "Hazır. {name} yakında bakar",
+        "direct": "{name} bunu doğrudan cevaplar",
+        "declined": "Geri aldınız",
+        "served": "Bunu zaten bir beceri yapıyor",
+        "nothing": "Oluşturmaya değer bir şey yok",
+        "ready_paused": "Hazır. Siz sürdürene kadar bekler"
+      }
+    },
+    "how": {
+      "title": "Nasıl çalışır",
+      "notice_title": "Fark eder",
+      "notice_body": "Aynı şeyi farklı günlerde istersiniz. {name} bunu bu bilgisayarda sayar.",
+      "build_title": "Oluşturur",
+      "build_body": "Uyan en küçük yardımcı: hatırlanacak bir şey, bir beceri, bir rutin veya bir ajan. Canlıya geçmeden önce kontrol edilir.",
+      "try_title": "Kullanımınız karar verir",
+      "try_body": "Etiketli bir denemede çalışır. Kullandığınız kalır, kullanmadığınız arşivlenir. Geri al onu tek tıkla kaldırır."
+    },
+    "details": "Ayrıntılar",
+    "stop_footer": "Her şeyin aynı anda durması mı gerekiyor?",
+    "page": {
+      "subtitle": "{name} ajanından aynı şeyi tekrar tekrar istediğinizde, bunu sizin için yapan küçük bir yardımcı oluşturur. Herhangi bir yardımcıyı tek tıkla geri alabilirsiniz.",
+      "learning_title": "Nasıl çalıştığınızı öğreniyor · gün {day} / {days}",
+      "learning_body": "Yardımcılar {date} tarihinden itibaren görünebilir. O zamana kadar {name} yalnızca not alır.",
+      "learning_body_nodate": "İlk {days} gün {name} yalnızca not alır.",
+      "empty_title": "Burada henüz bir şey yok",
+      "empty_body": "{name} ajanını her zamanki gibi kullanmaya devam edin. Aynı şeyi {days} farklı günde istediğinizde, onun için bir yardımcı burada görünür.",
+      "noticed_rule": "Bir şey {days} farklı günde istendiğinde bir yardımcı oluşturulur.",
+      "how_toggle": "Bu nasıl çalışır?",
+      "pause_hint": "Yeni hiçbir şey fark edilmez veya oluşturulmaz. Yardımcılarınız çalışmaya devam eder.",
+      "stop_hint": "Çalışan her ajanı, görevi ve rutini durdurur."
+    }
+  }
+}

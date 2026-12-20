@@ -55,6 +55,7 @@ export const COMMON_LANGUAGE_CODES: readonly string[] = [
   "es",
   "zh",
   "pt",
+  "tr",
   "fr",
   "it",
   "nl",

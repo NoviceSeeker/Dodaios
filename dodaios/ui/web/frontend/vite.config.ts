@@ -115,7 +115,7 @@ function mobileStrings(): Plugin {
 }
 
 const LOCALE_PARTITION_PREFIX = "virtual:i18n-partition/";
-const LOCALE_PARTITION_RE = /^(core|ide|settings|extensions|workspace|misc)\/(en|de|es|pt|zh)$/;
+const LOCALE_PARTITION_RE = /^(core|ide|settings|extensions|workspace|misc)\/(en|de|es|pt|zh|tr)$/;
 
 /**
  * Slice `src/i18n/locales/<lang>.json` into a slim startup `core` partition
@@ -180,7 +180,7 @@ function localeSplitter(): Plugin {
 }
 
 const SETTINGS_SEARCH_PREFIX = "virtual:settings-search-index/";
-const SETTINGS_SEARCH_RE = /^(initial|en|de|es|pt|zh)$/;
+const SETTINGS_SEARCH_RE = /^(initial|en|de|es|pt|zh|tr)$/;
 
 /**
  * Emit compact per-language Settings search indexes (~45 KB per language
@@ -240,7 +240,7 @@ function settingsSearchIndex(): Plugin {
 }
 
 const QUICK_SWITCH_LABELS_ID = "virtual:quick-switch-labels";
-const QUICK_SWITCH_LANGUAGES = ["en", "de", "es", "pt", "zh"] as const;
+const QUICK_SWITCH_LANGUAGES = ["en", "de", "es", "pt", "zh", "tr"] as const;
 
 /**
  * Emit only the navigation/surface labels `quickSwitch.ts` searches across

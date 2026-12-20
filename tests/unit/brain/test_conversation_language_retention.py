@@ -130,16 +130,22 @@ def test_a_continuation_turn_keeps_its_phrase_language() -> None:
         TURN_LANGUAGE.reset(token)
     token = TURN_LANGUAGE.set("tr")
     try:
-        assert m._phrase_language("Continue the earlier request with the results") == "en"
+        # Turkish has its own phrase catalog: its error phrases stay Turkish.
+        assert m._phrase_language("Continue the earlier request with the results") == "tr"
         assert "Turkish" in m._reply_language_directive()
     finally:
         TURN_LANGUAGE.reset(token)
 
 
-def test_system_phrases_for_a_language_without_translations_are_english() -> None:
+def test_system_phrases_for_turkish_are_turkish() -> None:
+    # Turkish has a translated catalog, so its system phrases are Turkish.
     for text in _TURKISH:
-        assert resolve_output_language("auto", "unknown", text) == "en"
-    assert resolve_output_language("auto", None, "tamam", conversation_language="tr") == "en"
+        assert resolve_output_language("auto", "unknown", text) == "tr"
+    assert resolve_output_language("auto", None, "tamam", conversation_language="tr") == "tr"
+
+
+def test_system_phrases_for_a_language_without_translations_are_english() -> None:
+    assert resolve_output_language("auto", None, "ok", conversation_language="fr") == "en"
 
 
 def test_turkish_conversation_survives_short_turns_and_stays_turkish() -> None:
@@ -183,13 +189,12 @@ def test_model_is_told_to_answer_in_turkish() -> None:
     assert "German" not in directive
 
 
-def test_failure_phrases_in_a_turkish_conversation_are_always_english() -> None:
+def test_failure_phrases_in_a_turkish_conversation_are_turkish() -> None:
     m = _mgr()
     for text in _TURKISH:
         m._update_turn_language(text)
-        assert m._resolve_turn_lang() == "en", text
-        assert m._next_provider_down_phrase() in _PROVIDER_DOWN_PHRASES["en"]
-        assert m._action_failed_phrase(text) == m._action_failed_phrase("Do it now please")
+        assert m._resolve_turn_lang() == "tr", text
+        assert m._next_provider_down_phrase() in _PROVIDER_DOWN_PHRASES["tr"]
 
 
 def test_an_internal_english_prompt_does_not_change_the_conversation() -> None:
@@ -220,6 +225,6 @@ def test_a_forced_language_without_translations_is_pinned() -> None:
     assert "Turkish" in m._reply_language_directive()
 
 
-@pytest.mark.parametrize("lang", ["auto", "", "tr", "fr", "xx"])
+@pytest.mark.parametrize("lang", ["auto", "", "it", "fr", "xx"])
 def test_provider_down_phrase_falls_back_to_english(lang: str) -> None:
     assert _provider_down_phrase(lang, 0) == _PROVIDER_DOWN_PHRASES["en"][0]

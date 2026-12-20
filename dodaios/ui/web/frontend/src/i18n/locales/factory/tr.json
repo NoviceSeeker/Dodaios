@@ -1,0 +1,289 @@
+{
+  "factory": {
+    "alpine": {
+      "original_workpiece": "Orijinal iş parçası",
+      "receipt_unavailable": "Bu sürüm temizlendi, kaldırıldı veya bu projede artık erişilemiyor.",
+      "overview": "Bölge genel görünümü",
+      "agent_message": "Ajan mesajı",
+      "agent_response": "Ajan yanıtı",
+      "stream_offline": "Yerel Unreal işleyicisi bekleniyor",
+      "reconnect": "Yeniden bağlan",
+      "order": "Sipariş",
+      "all_orders": "Tüm proje siparişleri",
+      "day": "Son 24 saat · {n} iş parçası",
+      "more": "Daha fazla sonuç",
+      "title": "Fiyort Atölyeleri",
+      "summit": "Zirve",
+      "valley": "Vadi",
+      "harbor": "Liman",
+      "vacant": "Kullanılabilir alan",
+      "plot": "Alan {n}",
+      "place": "Buraya inşa et",
+      "projects": "Projeler",
+      "choose": "Bir proje seçin",
+      "assigned": "Atanan proje",
+      "storage": "Üs bu cihazda kaydedilemedi.",
+      "camera": "Hareket için WASD · Yörünge için Q / E · Yakınlaştırmak için kaydırın",
+      "output": "İş parçaları",
+      "recent": "Son değişiklik",
+      "crew": "Ekip",
+      "open": "İş parçasını incele",
+      "workbench": "Siparişler",
+      "offline": "Bağlantı kesildi",
+      "pending": "Proje kanıtı bekleniyor",
+      "lots": "İnşaat alanları",
+      "previous": "Önceki alan",
+      "next": "Sonraki alan"
+    },
+    "machine": {
+      "caster": "Döküm standı",
+      "press": "Pres",
+      "press_code": "Pres",
+      "press_image": "Pozlama başlığı",
+      "press_model": "Model yatağı",
+      "inspection": "Muayene köprüsü",
+      "gripper": "Aktarma tutucusu",
+      "bench": "Test tezgâhı"
+    },
+    "console": {
+      "no_order": "Sipariş yok",
+      "idle_line": "Bu hat boşta.",
+      "live": "Canlı · {time}",
+      "recorded": "Kaydedildi · {time}",
+      "staged": "Döküm hazırlanıyor. Sipariş gerçek.",
+      "question": "Ajan cevabınızı bekliyor.",
+      "caster": {
+        "ordered": "{n}. sipariş alındı"
+      },
+      "press": {
+        "produced": "Çıktı üretildi",
+        "file_exists": "Dosya mevcut · {kb} KB",
+        "image_note": "Plaka resmin kendi piksellerini gösteriyor.",
+        "model_note": "Dışa aktarıldığından beri gösteriliyor. Ondan önce hiçbir şey görülmedi.",
+        "stamped": "{n}. değişiklik damgalandı",
+        "files": "Bu siparişte {n} dosya değişti",
+        "waiting": "İlk çıktı bekleniyor",
+        "no_change": "Henüz kayıtlı değişiklik yok",
+        "from_command": "Bir komutla yazıldı · satırlar Git'ten"
+      },
+      "inspection": {
+        "none": "Kayıtlı kontrol yok",
+        "none_line": "Bu sipariş için kayıtlı test, tür veya lint çalıştırması yok.",
+        "stale": "Kontrol işten daha eski",
+        "stale_line": "{n}. değişiklikte çalıştı; sipariş {now}. değişiklikte.",
+        "passed": "Kontrol geçti",
+        "failed": "Kontrol başarısız",
+        "unread": "Kontrol çalıştı, sonuç okunmadı",
+        "unread_line": "Çalışma sonuç satırı yazdırmadı."
+      },
+      "check_kind": {
+        "test": "Test çalıştırması",
+        "types": "Tür kontrolü",
+        "lint": "Lint çalıştırması",
+        "build": "Oluştur",
+        "gate": "Kapı çalıştırması"
+      },
+      "gripper": {
+        "released": "Teslimat için serbest bırakıldı",
+        "turn_done": "Ajan turunu bitirdi.",
+        "holding": "Parça tutuluyor",
+        "until_done": "Ajan turunu bitirince devam eder."
+      },
+      "bench": {
+        "ready": "Sonuç hazır",
+        "waiting": "Henüz bir şey teslim edilmedi"
+      }
+    },
+    "plate": {
+      "revision": "{n}. değişiklik · {files} dosya",
+      "ordered": "Sipariş edildi",
+      "model": "Dışa aktarılan model",
+      "model_note": "{kb} KB · {time} dışa aktarıldı",
+      "no_file": "Adı verilen dosya yok",
+      "no_lines": "Değişiklik satır içermiyor.",
+      "more_lines": "{n} değişen satır daha",
+      "awaiting_output": "Henüz çıktı yok",
+      "check_passed": "Geçti",
+      "check_failed": "Başarısız",
+      "check_unread": "Çalıştı, sonuç okunmadı"
+    },
+    "bench": {
+      "title": "Test tezgâhı",
+      "empty": "Bu hatta sipariş yok",
+      "delivered": "Teslim edildi",
+      "state": {
+        "question": "Cevabınızı bekliyor",
+        "working": "Çalışıyor",
+        "delivered": "Teslim edildi",
+        "failed": "Başarısız",
+        "stopped": "Durduruldu",
+        "idle": "Henüz sipariş yok"
+      },
+      "agent": "Ajan: {agent}",
+      "changes": "{files} dosyada {n} değişiklik",
+      "finished_at": "{time} bitti",
+      "no_check": "Kayıtlı kontrol yok",
+      "open_hint": "Sonucu açmak için konsolda E'ye basın"
+    },
+    "stop": {
+      "name": "Durak {n}",
+      "idle": "Boş hat"
+    },
+    "hud": {
+      "title": "Fabrika",
+      "beta_badge": "BETA",
+      "beta_title": "BETA · Yapım aşamasında",
+      "beta_body": "Bu 3B Fabrika erken bir yapım aşaması önizlemesidir ve henüz düzgün çalışmıyor. Kontroller, fizik ve görseller aktif olarak geliştiriliyor.",
+      "beta_dismiss": "Anladım",
+      "exit": "Ayrıl",
+      "handheld": "El cihazı",
+      "fixture": "Örnek siparişler",
+      "offline": "Uygulamaya bağlantı yok",
+      "asks": "{agent} soruyor · #{code}",
+      "tram_at": "Fabrika tramvayı · {n}. durakta",
+      "tram_to": "Fabrika tramvayı · sonraki: {n}. durak",
+      "level": {
+        "first": "Döküm ve pres",
+        "inspection": "Muayene katı",
+        "bench": "Tezgâh salonu"
+      },
+      "hint_aboard": "Fabrika tramvayındasınız · W A S D veya E sizi sonraki durakta indirir · etrafa bakmak için sürükleyin · el cihazı için Tab",
+      "hint": "Etrafa bakmak için tıklayın · yürümek için W A S D · zıplamak için Boşluk · koşmak için Shift · görünümü değiştirmek için V · el cihazı için Tab",
+      "hint_looking": "Yürümek için W A S D · zıplamak için Boşluk · koşmak için Shift · görünümü değiştirmek için V · el cihazı için Tab · Esc imleci serbest bırakır",
+      "view_first": "Birinci şahıs",
+      "view_third": "Üçüncü şahıs",
+      "sound_on": "Ses açık",
+      "sound_off": "Ses kapalı",
+      "workshops_nav": "Atölyeler"
+    },
+    "prompt": {
+      "alight": "{n}. durakta in",
+      "alight_next": "{n}. durakta in",
+      "getting_off": "{n}. durakta iniliyor …",
+      "ride_down": "Devam et, kuyudan aşağı",
+      "ride_up": "Devam et, kuyudan yukarı",
+      "board": "Tramvaya bin",
+      "call": "Tramvayı çağır",
+      "open": "#{code} sonucunu aç",
+      "talk": "{agent} ile konuş",
+      "replay": "Kayıtlı siparişi yeniden çalıştır"
+    },
+    "handheld": {
+      "title": "Fabrika el cihazı",
+      "close": "El cihazını kaldır",
+      "foot": "Her mesaj kodunun adını verdiği yazışmaya gider, başka hiçbirine değil.",
+      "tab": {
+        "orders": "Siparişler",
+        "ask": "Sorular",
+        "new": "Yeni sipariş",
+        "settings": "Ayarlar"
+      },
+      "no_line": "Hat yok",
+      "no_orders": "Şu anda hiçbir kodlama ajanının siparişi yok.",
+      "no_questions": "Cevap bekleyen ajan yok.",
+      "approval": "Çalıştırmak istiyor: {tool}",
+      "allow": "İzin ver",
+      "decline": "Geri çevir",
+      "plan_ready": "İncelemeniz için bir plan hazır. Okumak için yazışmayı açın.",
+      "recommended": "önerilen",
+      "send_answers": "Cevapları gönder",
+      "reply_placeholder": "#{code} için cevabınız",
+      "send": "Gönder",
+      "send_failed": "Bu iletilmedi. Tekrar deneyin.",
+      "fact": {
+        "order": "Sipariş",
+        "order_value": "No. {n}, {time} verildi",
+        "output": "Çıktı",
+        "check": "Kontrol et",
+        "where": "Yer"
+      },
+      "follow": "Takip et",
+      "following": "Takip ediliyor",
+      "tram_to": "{n}. durağa tramvay",
+      "replay": "Yeniden çalıştır",
+      "open_thread": "Konuyu aç",
+      "message_placeholder": "#{code} için mesaj",
+      "sent_to": "#{code} adresine gönderildi.",
+      "new": {
+        "agents": "Üzerinde kim çalışıyor",
+        "agents_loading": "Kodlama ajanları okunuyor…",
+        "no_agents": "Kurulu kodlama ajanı yok.",
+        "folder": "Klasör",
+        "other_folder": "Başka klasör",
+        "request": "İstenen",
+        "placeholder": "İstediğiniz sonucu tarif edin.",
+        "place": "{n} sipariş ver",
+        "ask_assistant": "{name} karar versin",
+        "placed": "Verildi. Yeni hat döküm standında başlıyor.",
+        "asked": "Devredildi. Bir ajan başlatıldığında bir sipariş görünür.",
+        "note": "Seçilen her ajan bu istekle kendi yazışmasını başlatır. Bu, hesaplarınızda gerçek bir iştir.",
+        "note_fixture": "Örnek mod: buradaki yeni bir sipariş bir betik çalıştırır ve gerçek bir ajana ulaşmaz."
+      }
+    },
+    "settings": {
+      "graphics": "Grafikler",
+      "quality": {
+        "high": "Yüksek",
+        "balanced": "Dengeli",
+        "reduced": "Azaltılmış"
+      },
+      "quality_note": {
+        "high": "Altı hat, parıltı, tam kuyu.",
+        "balanced": "Dört hat, parıltı, daha hafif manzara.",
+        "reduced": "İki hat, parıltı yok, küçük dokular. Yavaş grafik donanımı için."
+      },
+      "calm": "Daha az kamera hareketi",
+      "calm_note": "Kafa sallanması ve sallanan figürler yok; tramvay ilk durakta bekler.",
+      "sound_note": "İsteğe bağlı endüstriyel ses ortamı; varsayılan olarak kapalı ve HUD'dan açılıp kapatılabilir.",
+      "start_over": "Ziyareti baştan başlat"
+    },
+    "viewer": {
+      "title": "Tezgâhtaki sonuç",
+      "close": "Kapat",
+      "results": "Siparişin ürettiği",
+      "nothing": "Bu sipariş hiçbir dosyayı değiştirmedi ve üretmedi.",
+      "loading": "Yükleniyor",
+      "file_unavailable": "Dosya okunamadı.",
+      "file_gone": "Dosya artık orada değil.",
+      "file_now": "Dosyanın şu anki hali, en son {time} yazıldı. Bu değişikliğin eklediği satırlar işaretlidir.",
+      "truncated": "kısaltıldı",
+      "model_unavailable": "Bu model yüklenemedi.",
+      "model_hint": "Döndürmek için sürükleyin · yakınlaştırmak için tekerlek",
+      "page_note": "Bu sipariş çalışabilen bir sayfa yazdı. Mühürlü çalışır: betikleri çalışır ama çerçevesinin dışındaki hiçbir şeye ulaşmaz.",
+      "page_run": "Çalıştır",
+      "kind": {
+        "image": "Resim",
+        "model": "3B model",
+        "page": "Sayfa"
+      },
+      "recorded": "{n}. değişiklik · {tool} · {time}",
+      "mode": {
+        "change": "Değişiklik",
+        "file": "Dosyanın şu anki hali"
+      },
+      "recorded_disk": "{n}. değişiklik · bir {tool} komutuyla yazıldı · {time}"
+    },
+    "fallback": {
+      "title": "Fabrika 3B grafik gerektiriyor",
+      "body": "Bu bilgisayarda veya pencerede şu anda 3B grafik yok. Siparişleriniz el cihazında yine listelenir ve ajanlara oradan cevap verebilirsiniz."
+    },
+    "workshops": {
+      "w01": "01 Sözdizimi Dökümhanesi",
+      "w02": "02 Kod Montajı",
+      "w03": "03 Uygulama Yüzeyi",
+      "w04": "04 Cam Diyagram",
+      "w05": "05 Ses Değirmeni",
+      "w06": "06 Görüntü Baskısı",
+      "w07": "07 Film Atölyesi",
+      "w08": "08 3B Model Atölyesi",
+      "w09": "09 Oyun Dünyası",
+      "w10": "10 Son Montaj"
+    },
+    "camera": {
+      "overview": "Genel bakış",
+      "walk": "Podyum",
+      "tram": "Fabrika tramvayı",
+      "follow": "Parçayı takip et"
+    }
+  }
+}

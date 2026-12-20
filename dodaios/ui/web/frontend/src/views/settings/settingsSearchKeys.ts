@@ -8,7 +8,7 @@
  * runtime matcher.
  */
 
-export const SETTINGS_SEARCH_LANGUAGES = ["en", "de", "es", "pt", "zh"] as const;
+export const SETTINGS_SEARCH_LANGUAGES = ["en", "de", "es", "pt", "zh", "tr"] as const;
 export type SettingsSearchLanguage = (typeof SETTINGS_SEARCH_LANGUAGES)[number];
 
 /**

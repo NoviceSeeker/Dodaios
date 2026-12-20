@@ -694,7 +694,7 @@ PROVIDERS: tuple[ProviderSpec, ...] = (
             "Any self-hosted server that speaks the OpenAI chat format: "
             "HuggingFace transformers serve (http://localhost:8000), llama.cpp "
             "llama-server (http://localhost:8080), LM Studio "
-            "(http://localhost:1234), vLLM, or an existing TGI. Set the server "
+            "(http://localhost:1234), vLLM, 9router (http://localhost:20128/v1, one endpoint for many free and paid models with automatic fallback), or an existing TGI. Set the server "
             "URL on this card — no cloud account, nothing leaves your network. "
             "The API key is optional; most local servers ignore it."
         ),

@@ -29,7 +29,9 @@ import {
 } from "./index";
 import { localeForUiLanguage } from "@/components/runs/format";
 
-const ROOT_LOCALES: Record<UiLanguage, Record<string, unknown>> = { en, de, es, pt, zh };
+// Turkish ("tr") is a partial catalog on purpose: missing keys fall back to English at runtime,
+// so it is checked by tr-locale.test.ts (placeholders only), not by the full-parity suite here.
+const ROOT_LOCALES: Record<Exclude<UiLanguage, "tr">, Record<string, unknown>> = { en, de, es, pt, zh };
 
 function collectLeaves(node: unknown, prefix = "", out: Map<string, unknown> = new Map()): Map<string, unknown> {
   if (node && typeof node === "object" && !Array.isArray(node)) {

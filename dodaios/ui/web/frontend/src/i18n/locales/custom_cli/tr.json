@@ -1,0 +1,33 @@
+{
+  "custom_cli": {
+    "title_add": "Kendi CLI'nizi ekleyin",
+    "title_edit": "Bu CLI'yi düzenle",
+    "description": "Herhangi bir etkileşimli terminal CLI'si burada bir bölmede çalışabilir. Ona bir ad ve onu başlatan komutu verin; yerleşik olanların göründüğü her yerde görünsün.",
+    "close": "Kapat",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "save_add": "CLI ekle",
+    "saving": "Kaydediliyor…",
+    "name": "Ad",
+    "name_placeholder": "örn. Aider",
+    "name_hint": "Seçicilerde göreceğiniz ve sesli söyleyeceğiniz ad.",
+    "command": "Komut",
+    "command_placeholder": "aider",
+    "command_hint": "Başlatmak için bir terminalde tam olarak yazacağınız şey.",
+    "command_shell_hint": "Komut birden fazla program olduğu için bu bir kabuk üzerinden çalışır. Tüm satır bittiğinde bölme kapanır.",
+    "description_label": "Açıklama",
+    "optional": "İsteğe bağlı",
+    "description_placeholder": "Bu CLI'nin ne olduğunu açıklayan tek satır.",
+    "at_reference": "Bırakılan dosyaları @yol olarak yaz",
+    "at_reference_hint": "Çoğu modern kodlama CLI'si @yol'u açılacak bir dosya olarak okur. Bunu kapalı bırakırsanız yollar tırnak içinde yapıştırılır.",
+    "threads_title": "Yazışmalarda çalıştır (isteğe bağlı)",
+    "headless_command": "Başsız komut",
+    "headless_command_hint": "Bu CLI'nin Agentic IDE yazışmalarında bir sağlayıcı olarak da görünmesini sağlar. Mesajın gideceği yere {prompt} kullanın; çıkarırsanız mesaj stdin üzerinden gönderilir. Cevap, komutun yazdırdığı şeydir.",
+    "headless_resume": "Sürdürme komutu",
+    "headless_resume_hint": "Takip turları için kullanılır. {session} konuşma kimliğiyle değiştirilir. Her turda baştan başlamak için boş bırakın.",
+    "pick_logo": "Bir logo seçin",
+    "remove_logo": "Logoyu kaldır",
+    "remove_logo_short": "Kaldır",
+    "logo_label": "Logo"
+  }
+}

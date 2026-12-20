@@ -1,0 +1,42 @@
+{
+  "chat_tools": {
+    "curated": {
+      "browser": {
+        "label": "Tarayıcı",
+        "hint": "Kendi tarayıcınızda web'de bir şey yapın"
+      },
+      "web_search": {
+        "label": "Web araması",
+        "hint": "Web'de bir şey arayın"
+      },
+      "computer_use": {
+        "label": "Bilgisayar kullanımı",
+        "hint": "Bu bilgisayarın ekranında fare ve klavyeyle çalışın"
+      },
+      "memory": {
+        "label": "Bellek",
+        "hint": "Dodaios'un sizin hakkınızda hatırladıkları"
+      },
+      "reminders": {
+        "label": "Hatırlatıcılar",
+        "hint": "Hatırlatıcılarınızı ayarlayın, listeleyin veya bitirin"
+      },
+      "artifact": {
+        "label": "Yapıt",
+        "hint": "Etkileşimli bir sayfa oluşturun"
+      },
+      "screenshot": {
+        "label": "Ekran görüntüsü",
+        "hint": "Ekranınızın bir resmi"
+      },
+      "phone_call": {
+        "label": "Telefon araması",
+        "hint": "Kayıtlı kişilerinizden birini arayın"
+      },
+      "contacts": {
+        "label": "Kişiler",
+        "hint": "Kayıtlı bir kişiyi arayın"
+      }
+    }
+  }
+}

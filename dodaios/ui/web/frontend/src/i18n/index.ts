@@ -12,7 +12,7 @@
  *   <span>{t("nav.skills")}</span>
  *
  *   import { useUiLanguage, setUiLanguage } from "@/i18n";
- *   const lang = useUiLanguage();      // "en" | "de" | "es" | "zh" | "pt"
+ *   const lang = useUiLanguage();      // "en" | "de" | "es" | "zh" | "pt" | "tr"
  *   setUiLanguage("de");               // updates reactively when loaded
  *
  * STT recognition language (what Whisper transcribes the spoken voice INTO) is
@@ -28,7 +28,7 @@ import {
   type DeferredLocalePartition,
 } from "./localePartitions";
 
-export type UiLanguage = "en" | "de" | "es" | "zh" | "pt";
+export type UiLanguage = "en" | "de" | "es" | "zh" | "pt" | "tr";
 // "auto" mirrors the user's input language; the rest hard-pin the reply language.
 // Mirrors jarvis/brain/manager.py::SUPPORTED_REPLY_LANGUAGES (single source of truth).
 export type ReplyLanguage = "auto" | "en" | "de" | "es" | "pt";
@@ -57,7 +57,7 @@ export function normalizeUiLanguage(v: unknown): UiLanguage | null {
 }
 
 export function isUiLanguage(v: unknown): v is UiLanguage {
-  return v === "en" || v === "de" || v === "es" || v === "zh" || v === "pt";
+  return v === "en" || v === "de" || v === "es" || v === "zh" || v === "pt" || v === "tr";
 }
 
 function normalizeReplyLanguage(v: unknown): ReplyLanguage | null {
@@ -86,6 +86,7 @@ const RESOURCES: Record<UiLanguage, Record<string, unknown>> = {
   es: enCoreJson,
   zh: enCoreJson,
   pt: enCoreJson,
+  tr: enCoreJson,
 };
 
 type LazyUiLanguage = Exclude<UiLanguage, "en">;
@@ -95,6 +96,7 @@ const UI_LOCALE_LOADERS: Record<LazyUiLanguage, () => Promise<unknown>> = {
   es: () => import("virtual:i18n-partition/core/es"),
   zh: () => import("virtual:i18n-partition/core/zh"),
   pt: () => import("virtual:i18n-partition/core/pt"),
+  tr: () => import("virtual:i18n-partition/core/tr"),
 };
 const UI_LOCALE_PROMISES: Partial<Record<LazyUiLanguage, Promise<void>>> = {};
 
@@ -108,6 +110,7 @@ const DEFERRED_PARTITION_LOADERS: Record<
     es: () => import("virtual:i18n-partition/ide/es"),
     zh: () => import("virtual:i18n-partition/ide/zh"),
     pt: () => import("virtual:i18n-partition/ide/pt"),
+    tr: () => import("virtual:i18n-partition/ide/tr"),
   },
   settings: {
     en: () => import("virtual:i18n-partition/settings/en"),
@@ -115,6 +118,7 @@ const DEFERRED_PARTITION_LOADERS: Record<
     es: () => import("virtual:i18n-partition/settings/es"),
     zh: () => import("virtual:i18n-partition/settings/zh"),
     pt: () => import("virtual:i18n-partition/settings/pt"),
+    tr: () => import("virtual:i18n-partition/settings/tr"),
   },
   extensions: {
     en: () => import("virtual:i18n-partition/extensions/en"),
@@ -122,6 +126,7 @@ const DEFERRED_PARTITION_LOADERS: Record<
     es: () => import("virtual:i18n-partition/extensions/es"),
     zh: () => import("virtual:i18n-partition/extensions/zh"),
     pt: () => import("virtual:i18n-partition/extensions/pt"),
+    tr: () => import("virtual:i18n-partition/extensions/tr"),
   },
   workspace: {
     en: () => import("virtual:i18n-partition/workspace/en"),
@@ -129,6 +134,7 @@ const DEFERRED_PARTITION_LOADERS: Record<
     es: () => import("virtual:i18n-partition/workspace/es"),
     zh: () => import("virtual:i18n-partition/workspace/zh"),
     pt: () => import("virtual:i18n-partition/workspace/pt"),
+    tr: () => import("virtual:i18n-partition/workspace/tr"),
   },
   misc: {
     en: () => import("virtual:i18n-partition/misc/en"),
@@ -136,6 +142,7 @@ const DEFERRED_PARTITION_LOADERS: Record<
     es: () => import("virtual:i18n-partition/misc/es"),
     zh: () => import("virtual:i18n-partition/misc/zh"),
     pt: () => import("virtual:i18n-partition/misc/pt"),
+    tr: () => import("virtual:i18n-partition/misc/tr"),
   },
 };
 
@@ -300,6 +307,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/chat_tools/es.json"),
     zh: () => import("./locales/chat_tools/zh.json"),
     pt: () => import("./locales/chat_tools/pt.json"),
+    tr: () => import("./locales/chat_tools/tr.json"),
   },
   marketplace: {
     en: () => import("./locales/marketplace/en.json"),
@@ -307,6 +315,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/marketplace/es.json"),
     zh: () => import("./locales/marketplace/zh.json"),
     pt: () => import("./locales/marketplace/pt.json"),
+    tr: () => import("./locales/marketplace/tr.json"),
   },
   local_models: {
     en: () => import("./locales/local_models/en.json"),
@@ -314,6 +323,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/local_models/es.json"),
     zh: () => import("./locales/local_models/zh.json"),
     pt: () => import("./locales/local_models/pt.json"),
+    tr: () => import("./locales/local_models/tr.json"),
   },
   society: {
     en: () => import("./locales/society/en.json"),
@@ -321,6 +331,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/society/es.json"),
     zh: () => import("./locales/society/zh.json"),
     pt: () => import("./locales/society/pt.json"),
+    tr: () => import("./locales/society/tr.json"),
   },
   computers: {
     en: () => import("./locales/computers/en.json"),
@@ -328,6 +339,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/computers/es.json"),
     zh: () => import("./locales/computers/zh.json"),
     pt: () => import("./locales/computers/pt.json"),
+    tr: () => import("./locales/computers/tr.json"),
   },
   onboarding: {
     en: () => import("./locales/onboarding/en.json"),
@@ -335,6 +347,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/onboarding/es.json"),
     zh: () => import("./locales/onboarding/zh.json"),
     pt: () => import("./locales/onboarding/pt.json"),
+    tr: () => import("./locales/onboarding/tr.json"),
   },
   node_editors: {
     en: () => import("./locales/node_editors/en.json"),
@@ -342,6 +355,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/node_editors/es.json"),
     zh: () => import("./locales/node_editors/zh.json"),
     pt: () => import("./locales/node_editors/pt.json"),
+    tr: () => import("./locales/node_editors/tr.json"),
   },
   appshot_editor: {
     en: () => import("./locales/appshot_editor/en.json"),
@@ -349,6 +363,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/appshot_editor/es.json"),
     zh: () => import("./locales/appshot_editor/zh.json"),
     pt: () => import("./locales/appshot_editor/pt.json"),
+    tr: () => import("./locales/appshot_editor/tr.json"),
   },
   providers: {
     en: () => import("./locales/providers/en.json"),
@@ -356,6 +371,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/providers/es.json"),
     zh: () => import("./locales/providers/zh.json"),
     pt: () => import("./locales/providers/pt.json"),
+    tr: () => import("./locales/providers/tr.json"),
   },
   custom_cli: {
     en: () => import("./locales/custom_cli/en.json"),
@@ -363,12 +379,14 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/custom_cli/es.json"),
     zh: () => import("./locales/custom_cli/zh.json"),
     pt: () => import("./locales/custom_cli/pt.json"),
+    tr: () => import("./locales/custom_cli/tr.json"),
   },
   thread_overview: {
     en: () => import("./locales/thread_overview/en.json"),
     de: () => import("./locales/thread_overview/de.json"),
     es: () => import("./locales/thread_overview/es.json"),
     pt: () => import("./locales/thread_overview/pt.json"),
+    tr: () => import("./locales/thread_overview/tr.json"),
     zh: () => import("./locales/thread_overview/zh.json"),
   },
   pane_review: {
@@ -377,6 +395,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/pane_review/es.json"),
     zh: () => import("./locales/pane_review/zh.json"),
     pt: () => import("./locales/pane_review/pt.json"),
+    tr: () => import("./locales/pane_review/tr.json"),
   },
   memory: {
     en: () => import("./locales/memory/en.json"),
@@ -384,6 +403,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/memory/es.json"),
     zh: () => import("./locales/memory/zh.json"),
     pt: () => import("./locales/memory/pt.json"),
+    tr: () => import("./locales/memory/tr.json"),
   },
   self_build: {
     en: () => import("./locales/self_build/en.json"),
@@ -391,6 +411,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/self_build/es.json"),
     zh: () => import("./locales/self_build/zh.json"),
     pt: () => import("./locales/self_build/pt.json"),
+    tr: () => import("./locales/self_build/tr.json"),
   },
   factory: {
     en: () => import("./locales/factory/en.json"),
@@ -398,6 +419,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/factory/es.json"),
     zh: () => import("./locales/factory/zh.json"),
     pt: () => import("./locales/factory/pt.json"),
+    tr: () => import("./locales/factory/tr.json"),
   },
   self_improvement: {
     en: () => import("./locales/self_improvement/en.json"),
@@ -405,6 +427,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/self_improvement/es.json"),
     zh: () => import("./locales/self_improvement/zh.json"),
     pt: () => import("./locales/self_improvement/pt.json"),
+    tr: () => import("./locales/self_improvement/tr.json"),
   },
   learning_book: {
     en: () => import("./locales/learning_book/en.json"),
@@ -412,6 +435,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/learning_book/es.json"),
     zh: () => import("./locales/learning_book/zh.json"),
     pt: () => import("./locales/learning_book/pt.json"),
+    tr: () => import("./locales/learning_book/tr.json"),
   },
   agent_reviews: {
     en: () => import("./locales/agent_reviews/en.json"),
@@ -419,6 +443,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/agent_reviews/es.json"),
     zh: () => import("./locales/agent_reviews/zh.json"),
     pt: () => import("./locales/agent_reviews/pt.json"),
+    tr: () => import("./locales/agent_reviews/tr.json"),
   },
   folio: {
     en: () => import("./locales/folio/en.json"),
@@ -426,6 +451,7 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/folio/es.json"),
     zh: () => import("./locales/folio/zh.json"),
     pt: () => import("./locales/folio/pt.json"),
+    tr: () => import("./locales/folio/tr.json"),
   },
   trust: {
     en: () => import("./locales/trust/en.json"),
@@ -433,11 +459,12 @@ const CHUNK_LOADERS: Record<LocaleChunk, Record<UiLanguage, () => Promise<unknow
     es: () => import("./locales/trust/es.json"),
     zh: () => import("./locales/trust/zh.json"),
     pt: () => import("./locales/trust/pt.json"),
+    tr: () => import("./locales/trust/tr.json"),
   },
-  voice: { en: voiceLocale("en"), de: voiceLocale("de"), es: voiceLocale("es"), zh: voiceLocale("zh"), pt: voiceLocale("pt") },
+  voice: { en: voiceLocale("en"), de: voiceLocale("de"), es: voiceLocale("es"), zh: voiceLocale("zh"), pt: voiceLocale("pt"), tr: voiceLocale("tr") },
 };
 
-const EXTRA: Record<UiLanguage, Record<string, unknown>[]> = { en: [], de: [], es: [], zh: [], pt: [] };
+const EXTRA: Record<UiLanguage, Record<string, unknown>[]> = { en: [], de: [], es: [], zh: [], pt: [], tr: [] };
 const REQUESTED_CHUNKS = new Set<LocaleChunk>();
 const CHUNK_LANG_PROMISES = new Map<string, Promise<void>>();
 const LOADED_CHUNK_LANGS = new Set<string>();
@@ -626,6 +653,13 @@ function pushUi(lang: UiLanguage): void {
 
 export async function hydrateUiLanguage(): Promise<void> {
   const epoch = uiWriteEpoch;
+  // Turkish is a frontend-only addition: a backend that predates it cannot store "tr"
+  // and reports its own default. Keep the locally chosen Turkish instead of overwriting it.
+  try {
+    if (normalizeUiLanguage(localStorage.getItem(UI_KEY)) === "tr") return;
+  } catch {
+    /* no storage */
+  }
   try {
     const res = await fetch(UI_LANGUAGE_ENDPOINT);
     if (!res.ok || epoch !== uiWriteEpoch) return;

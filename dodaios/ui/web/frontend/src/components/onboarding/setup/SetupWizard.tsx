@@ -28,7 +28,7 @@ import { WIZARD_STEP_IDS, type WizardStepId } from "./setupSteps";
 
 const OnboardingVoiceProviders = lazy(() => import("@/views/apikeys/VoiceProviderSetup"));
 
-const LANGS: UiLanguage[] = ["en", "de", "es", "zh", "pt"];
+const LANGS: UiLanguage[] = ["en", "de", "es", "zh", "pt", "tr"];
 // Each language names itself, so a reader finds theirs before they can read
 // the rest of the window. Latin-script codes read fine as letters; Chinese
 // readers look for the characters.
@@ -38,6 +38,7 @@ const LANG_SWITCH_LABEL: Record<UiLanguage, string> = {
   es: "ES",
   zh: "中文",
   pt: "PT",
+  tr: "TR",
 };
 
 export function SetupWizard({

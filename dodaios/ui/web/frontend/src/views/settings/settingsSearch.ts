@@ -17,6 +17,7 @@ const INDEX_LOADERS: Record<UiLanguage, () => Promise<{ default: SettingsSearchI
   es: () => import("virtual:settings-search-index/es"),
   pt: () => import("virtual:settings-search-index/pt"),
   zh: () => import("virtual:settings-search-index/zh"),
+  tr: () => import("virtual:settings-search-index/tr"),
 };
 
 const INFLIGHT = new Map<UiLanguage, Promise<void>>();

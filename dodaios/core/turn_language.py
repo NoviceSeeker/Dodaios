@@ -77,6 +77,13 @@ TURN_LANGUAGE: ContextVar[str | None] = ContextVar("jarvis.turn_language", defau
 #: catalog; it lives on the brain's reply-language set, not here.
 _REPLY_PINS: frozenset[str] = frozenset(SUPPORTED_LOCALES)
 
+#: The languages the word-list detector below can tell apart (``_SETS`` and
+#: ``normalize_language_tag``). This is NOT the same set as ``_REPLY_PINS``: a
+#: language may have translated system phrases (Turkish) while still being
+#: recognised through the "other language" signals. Keeping the two apart lets
+#: a catalog be added without teaching the detector a new vocabulary.
+_DETECTOR_LOCALES: frozenset[str] = frozenset(("de", "en", "es", "pt"))
+
 #: A turn with at most this many word tokens is a "thin" turn — a one- or
 #: two-word interjection ("Now", "Stop now", "jetzt", a lone loanword). A thin
 #: turn must NOT redefine an established conversation's language; it is spoken in
@@ -319,11 +326,11 @@ def normalize_language_tag(tag: object) -> str:
 
 # Whisper reports language NAMES; local STT reports ISO codes.
 _OTHER_TAG_TO_CODE: dict[str, str] = {
-    **{code: code for code in LANGUAGE_NAMES if code not in _REPLY_PINS},
+    **{code: code for code in LANGUAGE_NAMES if code not in _DETECTOR_LOCALES},
     **{
         name.lower(): code
         for code, name in LANGUAGE_NAMES.items()
-        if code not in _REPLY_PINS
+        if code not in _DETECTOR_LOCALES
     },
     "tur": "tr", "türkçe": "tr", "turkce": "tr",  # i18n-allow
     "fra": "fr", "fre": "fr", "français": "fr", "francais": "fr",
@@ -738,7 +745,7 @@ def validate_output_language(
     ``indeterminate`` (non-blocking).
     """
     target = normalize_language_tag(resolved_language)
-    if target not in _REPLY_PINS:
+    if target not in _DETECTOR_LOCALES:
         return OutputLanguageValidation("indeterminate", target, "unknown")
 
     prose = _prose_for_output_validation(text)
@@ -900,7 +907,7 @@ def _has_language_switch_evidence(text: str, detected: str) -> bool:
     prose = _prose_for_input(text)
     if not prose:
         return False
-    if detected not in SUPPORTED_LOCALES:
+    if detected not in _DETECTOR_LOCALES:
         return detected != "unknown" and _detect_other_language(prose)[0] == detected
     tokens = set(_extract_tokens(prose))
     scores = {code: len(tokens & vocabulary) for code, vocabulary in _SETS}

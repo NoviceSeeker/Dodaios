@@ -1,0 +1,572 @@
+{
+  "folio": {
+    "title": "Fikirler ve Uygulama",
+    "subtitle": "{name} ajanının kodlama projelerinizde önerdikleri ve oluşturdukları. Neyin çalışacağına ve neyin birleştirileceğine burada siz karar verirsiniz.",
+    "loading": "Fikirler ve Uygulama yükleniyor",
+    "error": {
+      "unavailable": "Fikirler ve Uygulama bu uygulamada henüz çalışmıyor. Uygulamayı yeniden başlatın. Bu mesaj kalırsa nedeni uygulama günlüğünde yazar.",
+      "load": "Fikirler ve Uygulama yüklenemedi ({detail}). Uygulamanın çalıştığını kontrol edip tekrar deneyin.",
+      "retry": "Tekrar dene"
+    },
+    "status": {
+      "last": "Projelerinize son bakış: {when}.",
+      "never": "{name} henüz projelerinize bakmadı. İlk bakış birkaç dakika içinde başlar.",
+      "running": "Şu anda üzerinde çalışılan: {what}.",
+      "seat": "Kodlama ajanı: {seat}."
+    },
+    "pause": {
+      "stop": "Her şeyi duraklat",
+      "resume": "Sürdür",
+      "banner": "Her şey duraklatıldı. Siz sürdürene kadar yeni hiçbir şey başlamaz."
+    },
+    "spine": {
+      "label": "Projeleriniz",
+      "waiting": "Sizi bekleyen: {n}"
+    },
+    "none": {
+      "title": "Hiçbir proje açık değil",
+      "body": "Projeler'i açın ve birini açın. {name} birkaç dakika içinde onu okumaya başlar."
+    },
+    "projects": {
+      "open": "Projeler",
+      "title": "Projeler",
+      "body": "Bir projeyi açın, {name} onunla ilgilensin: kodu okur, iş önerir ve izin verdiklerinizi oluşturur. Kapatın, orada yeni hiçbir şey başlamaz.",
+      "done": "Bitti"
+    },
+    "first": {
+      "title": "Hangi projelerle ilgileneyim?",
+      "body": "{name} açtığınız projeleri okur, iş önerir ve izin verdiklerinizi oluşturur. Son zamanlarda çalıştığınız projeler zaten açık. Siz onaylamadan hiçbir şey çalışmaz ve seçimi istediğiniz zaman değiştirebilirsiniz.",
+      "confirm": "Bu projelerle ilgilen",
+      "count": "Açık: {total} içinden {n}",
+      "none": "Bu bilgisayarda kodlama projesi bulunamadı. Agentic IDE'de bir proje klasörü açın; ardından burada görünür."
+    },
+    "sync": {
+      "reading": "{name} projelerinizi okuyor. Bu bir dakikaya kadar sürebilir; liste burada kendiliğinden görünür.",
+      "refreshing": "Liste yenileniyor."
+    },
+    "project": {
+      "switch": "{project} ile ilgilen",
+      "chosen_active": "{name} tarafından seçildi: etkin",
+      "chosen_quiet": "{name} tarafından bırakıldı: sessiz",
+      "yours_on": "Sizin tarafınızdan açıldı",
+      "yours_off": "Sizin tarafınızdan kapatıldı",
+      "auto": "{name} karar versin",
+      "activity": "Son 14 gün: commit {commits}, ajan yazışması {threads}",
+      "opened": "son açılmasından bu yana geçen gün: {days}",
+      "opened_today": "bugün açıldı",
+      "never_opened": "uygulamada hiç açılmadı",
+      "mode": "Mod"
+    },
+    "host": {
+      "github": "GitHub · {repo}",
+      "local": "Yerel git, GitHub'da değil"
+    },
+    "blocked": {
+      "title": "Burada hiçbir şey çalışamaz."
+    },
+    "mode": {
+      "1": {
+        "name": "Öneriler bekler",
+        "text": "{name} fikri ve kodlama ajanı için talimatı yazar. Siz onaylayana kadar hiçbir şey çalışmaz."
+      },
+      "2": {
+        "name": "Pull request'e kadar",
+        "text": "{name} kendi başına oluşturur ve bir pull request'te durur. Burada onaylayana kadar hiçbir şey birleştirilmez.",
+        "text_local": "{name} kendi başına oluşturur ve yerel bir dalda durur. Değişiklikleri burada okuyup onaylayana kadar hiçbir şey birleştirilmez."
+      },
+      "3": {
+        "name": "main'e kadar",
+        "text": "{name} kendi başına oluşturur, kontrol eder ve birleştirir. Ne olduğunu geçmişte okursunuz."
+      },
+      "title": "{name} ne kadar ileri gidebilir"
+    },
+    "level": {
+      "title": "Burada gösterdikleri",
+      "now": "Seviye {now} / 4",
+      "numbers": "{settled} içinden {merged} birleştirildi, {clean} değiştirilmeden",
+      "none": "Henüz bitmiş iş yok.",
+      "about": "Seviye, değiştirilmeden birleştirilen işlerle yükselir. Seviyenin üstündeki işler her zaman onayınızı bekler."
+    },
+    "review": {
+      "title": "İncelemeniz için",
+      "empty": "İncelemenizi bekleyen bir şey yok. Biten işler birleştirilmeden önce burada görünür.",
+      "empty_mode1": "İncelemenizi bekleyen bir şey yok. Onayladığınız işler oluşturulduğunda burada görünür.",
+      "empty_mode3": "İncelemenizi bekleyen bir şey yok. Bu modda biten işler kendiliğinden birleştirilir ve geçmişte listelenir.",
+      "summary": "Ne yapıldı",
+      "tests": "Testler",
+      "tests_none": "Test sonucu bildirilmedi.",
+      "changed": "Değişen dosyalar: {n}",
+      "approve": "Onayla ve birleştir",
+      "approve_local": "Onayla ve dalı birleştir",
+      "changes": "Değişiklik iste",
+      "changes_label": "Kodlama ajanı neyi değiştirmeli?",
+      "changes_send": "Kodlama ajanına gönder",
+      "reject": "Reddet",
+      "reject_confirm": "Bu iş reddedilsin mi? Pull request kapatılır ve dalı silinir.",
+      "reject_confirm_local": "Bu iş reddedilsin mi? Dalı silinir.",
+      "reject_yes": "Evet, reddet",
+      "keep": "Sakla"
+    },
+    "critic": {
+      "title": "Eleştirmen",
+      "pass": "Değişikliği okudu ve itiraz edecek bir şey bulmadı.",
+      "object": "Bu değişikliğe itiraz ediyor:",
+      "none": "Bu değişiklik hakkında karar vermedi."
+    },
+    "pr": {
+      "link": "Pull request #{number}",
+      "draft": "taslak",
+      "checks": "Kontroller: {checks}",
+      "check": {
+        "success": "geçti",
+        "passing": "geçti",
+        "passed": "geçti",
+        "failure": "başarısız",
+        "failing": "başarısız",
+        "failed": "başarısız",
+        "pending": "hâlâ çalışıyor",
+        "running": "hâlâ çalışıyor",
+        "none": "yok"
+      }
+    },
+    "local": {
+      "note": "GitHub'da değil. İş yerel dalda bekliyor"
+    },
+    "diff": {
+      "title": "Değişiklikler",
+      "files": "Değişen dosyalar",
+      "loading": "Değişiklikler okunuyor",
+      "error": "Değişiklikler yüklenemedi ({detail}).",
+      "empty": "Bu dal hiçbir dosyayı değiştirmiyor.",
+      "truncated": "Değişiklik uzun. Burada yalnızca başı gösteriliyor.",
+      "binary": "Bu dosya metin değil, bu yüzden satırları gösterilemiyor.",
+      "no_lines": "Bu dosyanın hiçbir satırı gönderilen kısımda değil.",
+      "more": "{n} satır daha göster",
+      "status": {
+        "added": "yeni",
+        "modified": "değişti",
+        "deleted": "kaldırıldı",
+        "renamed": "yeniden adlandırıldı",
+        "A": "yeni",
+        "M": "değişti",
+        "D": "kaldırıldı",
+        "R": "yeniden adlandırıldı"
+      }
+    },
+    "proposals": {
+      "title": "Öneriler",
+      "empty": "{name} bu projeyi okur ve bir saat içinde ilk önerilerini yazar.",
+      "empty_blocked": "Öneri yok. Burada yeniden iş çalışabilir olur olmaz {name} birkaç tane yazar."
+    },
+    "proposal": {
+      "written": "{when} yazıldı",
+      "why": "Neden",
+      "hypothesis": "Hipotez",
+      "measure": "Ölçüt",
+      "evidence": "Görüldüğü yer",
+      "objection": "Eleştirmen itiraz ediyor",
+      "prompt_show": "Kodlama ajanı için talimatı oku",
+      "prompt_hide": "Talimatı gizle",
+      "prompt_none": "Henüz talimat yazılmadı.",
+      "level": "seviye {level} işi",
+      "above": "Bu, projenin {now} seviyesinin üstünde, bu yüzden her modda onayınızı bekler.",
+      "seal": "İnşa et",
+      "seal_title": "Bu öneriyi onayla. İş kuyruğa alınır.",
+      "discard": "At",
+      "auto": "Bu modda kendiliğinden başlar.",
+      "queued": "Onaylandı. Bir kodlama ajanı boşalır boşalmaz başlar.",
+      "rested": "Kaynağı dinleniyor, bu yüzden {name} onu kendiliğinden başlatmaz. Yine de onaylayabilirsiniz."
+    },
+    "kind": {
+      "fix": "Düzeltme",
+      "test": "Eksik test",
+      "feature": "Özellik",
+      "prototype": "Prototip",
+      "exploration": "Keşif",
+      "chore": "Bakım"
+    },
+    "source": {
+      "issue": "açık bir sorundan",
+      "scout": "kodu okurken bulundu",
+      "idea": "{name} ajanının bir fikri",
+      "person": "kendi fikriniz",
+      "signal": "takım konuşmasından"
+    },
+    "size": {
+      "small": "küçük değişiklik",
+      "medium": "orta değişiklik",
+      "large": "büyük değişiklik"
+    },
+    "scout": {
+      "button": "Şimdi yeni iş ara",
+      "sent": "{name} projeyi okuyor. Yeni öneriler burada görünür."
+    },
+    "idea": {
+      "label": "Bu proje için fikriniz",
+      "placeholder": "Bu proje için bir fikir tarif edin…",
+      "added": "Fikriniz listede.",
+      "send": "Fikri ekle"
+    },
+    "building": {
+      "empty": "Hiçbir şey oluşturulmuyor. Onaylanan bir öneri birkaç dakika içinde başlar.",
+      "empty_paused": "Hiçbir şey oluşturulmuyor. Her şey duraklatıldı."
+    },
+    "loop": {
+      "title": "İşin durumu",
+      "observe": "Gözlemle",
+      "hypothesize": "Hipotez kur",
+      "experiment": "Deney yap",
+      "verify": "Doğrula",
+      "learn": "Öğren"
+    },
+    "stage": {
+      "worktree": "Projenin temiz bir kopyası kuruluyor.",
+      "coding": "Kodlama ajanı yazıyor.",
+      "judging": "{name} sonucu talimatla karşılaştırıyor.",
+      "critic": "Eleştirmen değişikliği okuyor.",
+      "pushing": "Dal yayımlanıyor.",
+      "review": "İş incelemeyi bekliyor.",
+      "landing": "İş birleştiriliyor.",
+      "done": "Bitti."
+    },
+    "run": {
+      "provider": "kodlama ajanı: {provider}",
+      "branch": "dal",
+      "started": "{when} başladı",
+      "nudges": "{name} ajanının ajanı devam ettirdiği sayı: {n}",
+      "stop": "Bu işi durdur",
+      "thread": "Ajanın yazışmasını aç",
+      "thread_title": "Kodlama ajanının attığı her adım, Agentic IDE'de"
+    },
+    "journal": {
+      "title": "Günlük",
+      "empty": "Henüz satır yok.",
+      "older": "Önceki {n} satırı göster",
+      "kind": {
+        "nudge": "Devam ettirdi",
+        "answer": "Ajana cevap verdi",
+        "judge": "Değerlendirdi",
+        "critic": "Eleştirmen",
+        "review": "Gözden geçir"
+      }
+    },
+    "charter": {
+      "open": "Tüzük",
+      "title": "Tüzük",
+      "back": "İşe dön",
+      "loading": "Tüzük okunuyor",
+      "working": "Üzerinde çalışılıyor",
+      "state": {
+        "none": "Henüz tüzük yok",
+        "draft": "Bir taslak sizi bekliyor",
+        "confirmed": "Yürürlükte",
+        "amendment": "Değişiklikler sizi bekliyor"
+      },
+      "force": {
+        "draft": "siz onaylayana kadar hiçbir şey yürürlükte değil",
+        "amendment": "onaylanmış tüzük o zamana kadar yürürlükte kalır"
+      },
+      "at": {
+        "drafted": "{when} taslağı hazırlandı",
+        "changed": "{when} değiştirildi",
+        "confirmed": "{when} onaylandı",
+        "folio": "{when} taslağı hazırlandı",
+        "person": "{when} yazıldı"
+      },
+      "line": {
+        "in_force": "Yürürlükte",
+        "waits": "Sizi bekliyor"
+      },
+      "lists": "Tüzüğün listeleri",
+      "all": "Tümü",
+      "back_to_list": "Tüzüğe dön",
+      "passage": {
+        "folio": "Dayandığı bölüm",
+        "person": "İlk taslağının hazırlandığı bölüm"
+      },
+      "add_list": "Satırın gideceği liste",
+      "added": "{what} listesine eklendi. Onayınızı bekliyor.",
+      "full": "{what} {n} satır içeriyor, bir listenin alabileceği en fazla sayı. Önce birini kaldırın.",
+      "draft": "Projenin dosyalarından taslak hazırla",
+      "redraft": "Dosyaları yeniden oku",
+      "confirm": "Tüzüğü onayla",
+      "confirm_changes": "Değişiklikleri onayla",
+      "discard": "Taslağı at",
+      "discard_changes": "Değişiklikleri at",
+      "kept": "Taslağı hazırlanan {total} satırdan {n} tanesi tutuldu",
+      "missing": "Bu projede bulunamadı: {what}.",
+      "missing_kind": {
+        "readme": "bir README",
+        "docs_index": "belgelerin bir dizini",
+        "decisions": "karar kayıtları",
+        "instructions": "kodlama ajanları için talimat dosyaları"
+      },
+      "section": {
+        "audience": {
+          "title": "Kimin için",
+          "short": "Hedef kitle",
+          "hint": "Bu projenin yapıldığı kişiler."
+        },
+        "jobs": {
+          "title": "İnsanların üzerinden aldığı işler",
+          "short": "İşler",
+          "hint": "Birinin onunla ne başardığı, kendi sözleriyle."
+        },
+        "principles": {
+          "title": "Neyi temsil ediyor",
+          "short": "İlkeler",
+          "hint": "Bir seçim zor olduğunda projenin bağlı kaldığı şeyler."
+        },
+        "limits": {
+          "title": "Kesin sınırlar",
+          "short": "Kesin sınırlar",
+          "hint": "Her biri tek cümle, böylece bir öneri onunla karşılaştırılabilir. Hiçbir öneri birini aşamaz."
+        },
+        "not": {
+          "title": "Bilerek ne olmadığı",
+          "short": "Değildir",
+          "hint": "Projenin bilerek dışarıda bıraktıkları."
+        }
+      },
+      "empty": "Henüz satır yok.",
+      "yours": "Satırınız",
+      "change": {
+        "new": "Yeni",
+        "changed": "Değişti"
+      },
+      "removed": "Kaldırılacak",
+      "edit": "Yeniden ifade et",
+      "edit_label": "Şurada bir satırı yeniden ifade et: {what}",
+      "remove": "Kaldır",
+      "save": "Kaydet",
+      "cancel": "İptal",
+      "add": "Satırı ekle",
+      "add_label": "Şunun için kendi satırınız: {what}",
+      "error": {
+        "load": "Tüzük okunamadı. {detail}",
+        "charter_changed": "Tüzük siz okuduktan sonra değişti. Bir kez daha bakın, sonra karar verin.",
+        "charter_no_model": "Şu anda bunun için boşta abonelik veya yerel model yok. Hiçbir şey faturalanmadı. Daha sonra tekrar deneyin veya satırları kendiniz yazın.",
+        "charter_no_answer": "Model kullanılabilir bir cevap vermedi. Tekrar deneyin veya satırları kendiniz yazın.",
+        "charter_empty": "Bir tüzüğün en az bir satırı olmalı.",
+        "charter_nothing_waits": "Onayınızı bekleyen bir şey yok.",
+        "charter_first_visit": "Önce {name} ajanının hangi projelerle ilgileneceğini onaylayın.",
+        "charter_no_revision": "Bu projenin okunabilecek bir commit'i yok.",
+        "charter_no_project": "Bu proje artık kitaplıkta değil."
+      }
+    },
+    "chronicle": {
+      "title": "Geçmiş",
+      "empty": "Biten ve bırakılan işler burada en yenisi önce kaydedilir.",
+      "declined": "Ajan hiçbir şey değiştirmedi ve nedenini söyledi:"
+    },
+    "visual": {
+      "agent": "Onu oluşturan kodlama ajanı",
+      "kind": "İş türü",
+      "effort": "Efor",
+      "level": "Risk",
+      "level_ok": "Projenin {now} seviyesi içinde",
+      "level_above": "Projenin {now} seviyesinin üstünde: her zaman önce size sorar",
+      "source": "Fikrin kaynağı",
+      "experiment": "Deney",
+      "holds": "Tutarsa",
+      "holds_text": "O zaman bir düzeltme oluşturmaya değer ve bir sonraki öneri hangisi olduğunu söyler.",
+      "refuted": "Tutmazsa",
+      "refuted_text": "O zaman hiçbir şey değiştirilmez; öğrenilenler bir ders olarak saklanır.",
+      "path": "Oluşturduğunuzda ne olur",
+      "step_copy": "Projenin temiz bir kopyası kurulur",
+      "step_code": "{agent} değişikliği yazar",
+      "step_code_any": "Bir kodlama ajanı değişikliği yazar",
+      "step_check": "Testler ve kontroller çalışır",
+      "step_critic": "Bir eleştirmen değişikliği talimata göre okur",
+      "step_pr": "Bir pull request sizi bekler",
+      "step_branch": "Yerel bir dal sizi bekler",
+      "step_main": "Kendiliğinden main'e birleştirilir",
+      "path_waits": "Siz onaylamadan hiçbir şey main'e ulaşmaz.",
+      "path_main": "Bu modda biten işler kendiliğinden main'e gider. Geçmişte takip edebilirsiniz.",
+      "watching": "Projeleriniz izleniyor",
+      "paused": "Duraklatıldı",
+      "open_pr": "GitHub'da aç",
+      "status_title": "Fikirler ve Uygulama'nın son yaptıkları",
+      "pr": {
+        "draft": "taslak",
+        "open": "açık",
+        "merged": "birleştirildi",
+        "closed": "kapatıldı"
+      }
+    },
+    "inbox": {
+      "label": "{project} içinde iş",
+      "needs": "Size ihtiyaç var",
+      "learned": "Öğrenilenler",
+      "local_branch": "Yerel dal",
+      "needs_empty": "Şu anda size ihtiyaç duyan bir şey yok.",
+      "back": "Tüm kayıtlar",
+      "work": "Pull request'ler",
+      "ideas": "Fikirler",
+      "kinds": "İş türü",
+      "all_kinds": "Tümü",
+      "view_all": "Tümünü görüntüle",
+      "view_fewer": "Daha az göster",
+      "kind_empty": "Burada henüz bu tür bir iş yok."
+    },
+    "outcome": {
+      "merged": "birleştirildi",
+      "closed": "reddedildi",
+      "failed": "başarısız",
+      "declined": "ajan tarafından geri çevrildi",
+      "stopped": "durduruldu",
+      "rejected": "reddedildi",
+      "discarded": "atıldı"
+    },
+    "checks": {
+      "when": "geçerli: {trigger}",
+      "tally": "{passes} geçti, {fails} başarısız",
+      "origin": "kaynak: {origin}",
+      "archived": "arşivlendi"
+    },
+    "goals": {
+      "title": "{name} ajanının kendine koyduğu hedefler",
+      "baseline_none": "Konulduğunda burada böyle bir çalışma bitmemişti.",
+      "set": "{when} konuldu",
+      "judged": "{when} değerlendirildi",
+      "state": {
+        "open": "açık",
+        "met": "ulaşıldı",
+        "missed": "kaçırıldı",
+        "met_at_a_cost": "bir bedelle ulaşıldı",
+        "given_up": "vazgeçildi",
+        "superseded": "yerine başkası kondu"
+      },
+      "level": {
+        "name": "{next} seviyesine ulaş",
+        "text": "Sonraki {span} seviye-{level} çalışmasından en az {target} tanesi değiştirilmeden birleştirilir.",
+        "baseline": "Konulduğunda: son {counted} seviye-{level} çalışmasından {value} tanesi değiştirilmeden birleştirildi.",
+        "progress": "Şimdiye kadar {span} çalışmadan {counted} tanesi, bunların {value} tanesi değiştirilmeden birleştirildi.",
+        "result": "{counted} çalışmadan {value} tanesi değiştirilmeden birleştirildi."
+      },
+      "source": {
+        "name": "Daha iyi iş öner",
+        "text": "Bu kaynaktan ({source}) gelecek {span} önerinin en fazla {target} tanesi geri çevrilir veya atılır.",
+        "baseline": "Konulduğunda: son {counted} önerisinin {value} tanesi geri çevrildi veya atıldı.",
+        "progress": "Şimdiye kadar {span} öneriden {counted} tanesi, bunların {value} tanesi geri çevrildi veya atıldı.",
+        "result": "{counted} öneriden {value} tanesi geri çevrildi veya atıldı."
+      },
+      "nudges": {
+        "name": "Daha az ek talimat gereksin",
+        "text": "Sonraki {span} çalışmada çalışma başına ortanca en fazla {target} ek talimat.",
+        "baseline": "Konulduğunda: son {counted} çalışmada ortanca {value}.",
+        "progress": "Şimdiye kadar {span} çalışmadan {counted} tanesi, ortanca {value}.",
+        "progress_none": "Şimdiye kadar {span} çalışmadan {counted} tanesi.",
+        "result": "{counted} çalışmadaki ortanca {value} idi."
+      },
+      "row": {
+        "runs": "{span} çalışmadan {counted}",
+        "proposals": "{span} öneriden {counted}"
+      }
+    },
+    "record": {
+      "title": "İşi hakkında bildikleri",
+      "run_one": "1 çalışma",
+      "runs": "{n} çalışma",
+      "outcome": {
+        "clean": "{n} tanesi değiştirilmeden birleştirildi",
+        "corrected": "{n} tanesi siz değiştirdikten sonra birleştirildi",
+        "closed": "{n} tanesi kapatıldı veya reddedildi",
+        "failed": "{n} başarısız",
+        "declined": "{n} tanesi ajan tarafından geri çevrildi"
+      },
+      "progress": {
+        "too_few": "İyileşip iyileşmediğini söylemek için çok az çalışma: gereken {needed} içinden {settled}.",
+        "better": "İyileşiyor: son {of} çalışmadan {recent} tanesi değiştirilmeden birleştirildi, önceki {of} çalışmada {before}.",
+        "worse": "Kötüleşiyor: son {of} çalışmadan {recent} tanesi değiştirilmeden birleştirildi, önceki {of} çalışmada {before}.",
+        "same": "Değişiklik yok: son {of} çalışmadan {recent} tanesi değiştirilmeden birleştirildi, önceki {of} çalışmada {before}."
+      },
+      "nudges": "çalışma başına ek talimat, ortanca: {value}",
+      "mastered_title": "Son beş çalışmasından en az dördü değiştirilmeden birleştirildi. {name} önce başka iş türlerini başlatır.",
+      "sources": "Öneriler nereden geliyor",
+      "source": {
+        "proposed": "önerilen: {n}",
+        "started": "başlatılan: {n}",
+        "declined": "ajan tarafından geri çevrilen: {n}",
+        "discarded": "sizin tarafınızdan atılan: {n}",
+        "merged": "birleştirilen: {n}",
+        "row": "{total} içinden {n} başlatıldı"
+      },
+      "rest": "{since} tarihinden beri dinleniyor: son {n} önerisi geri çevrildi veya atıldı (geri çevrilen: {declined}, atılan: {discarded}). {until} tarihine kadar {name} önerilerinden hiçbirini kendiliğinden başlatmaz. Yine de onaylayabilirsiniz.",
+      "state": {
+        "unknown": "Henüz çalışma yok",
+        "too_few": "Çok az çalışma",
+        "learning": "Öğreniyor",
+        "mastered": "Ustalaşıldı",
+        "losing": "Gerileniyor",
+        "resting": "Dinleniyor"
+      },
+      "state_few": "Çok az çalışma: {needed} içinden {settled}",
+      "mark": {
+        "clean": "Değiştirilmeden birleştirildi",
+        "corrected": "Siz değiştirdikten sonra birleştirildi",
+        "closed": "Kapatıldı veya reddedildi",
+        "failed": "Başarısız",
+        "declined": "Ajan tarafından geri çevrildi"
+      },
+      "standing": {
+        "losing": "Gerileniyor: son çalışmaları öncekilerden daha kötü gitti.",
+        "resting": "Dinleniyor: {name} şimdilik bu işlerin hiçbirini kendiliğinden başlatmıyor."
+      },
+      "last_one": "Son çalışması",
+      "last": "Son {n} çalışması, en yenisi önce"
+    },
+    "research": {
+      "scope": "Soru kapsamlandırılıyor",
+      "title": "İncelemeler",
+      "inspect": "Proje kontrol ediliyor",
+      "sources": "Kaynaklar okunuyor",
+      "compare": "Yaklaşımlar karşılaştırılıyor",
+      "verify": "Kanıt kontrol ediliyor",
+      "ready": "Oluşturma sırasına hazır",
+      "building": "Oluşturma takip ediliyor",
+      "closed": "İnceleme kapandı",
+      "measured": "Etki ölçüldü",
+      "unknown": "Kanıt yetersiz",
+      "references": "Kanıt",
+      "unread": "Okunamayan kaynaklar",
+      "capacity": "Araştırma boş kapasite bekliyor.",
+      "retry": "Kapasite geri geldiğinde araştırma yeniden denenecek."
+    },
+    "row": {
+      "pr": "#{number}",
+      "created": "{when} oluşturuldu",
+      "updated": "{when} güncellendi",
+      "state": {
+        "open": "Aç",
+        "pending": "Kontroller hâlâ çalışıyor",
+        "failing": "Kontroller başarısız",
+        "building": "Çalışılıyor",
+        "merged": "Birleştirildi",
+        "failed": "Başarısız",
+        "idea": "Fikir",
+        "queued": "Onaylandı",
+        "check": "Kontrol et",
+        "lesson": "Ders"
+      }
+    },
+    "local_pr": {
+      "tabs_label": "Yerel pull request bölümleri",
+      "tab_conversation": "Konuşma",
+      "tab_commits": "Commit'ler",
+      "tab_files": "Değişen dosyalar",
+      "no_description": "Bu değişiklik için özet yazılmadı.",
+      "ready_to_merge": "Yerel dala birleştirilmeye hazır.",
+      "view_files": "Değişen dosyaları görüntüle",
+      "commits_empty": "Bu dal için henüz listelenen commit yok.",
+      "filter_files": "Dosyaları filtrele...",
+      "viewed_progress": "{done} / {total} görüntülendi",
+      "diff_mode": "Fark düzeni",
+      "diff_unified": "Birleşik",
+      "diff_split": "Böl",
+      "collapse_all": "Tümünü daralt",
+      "expand_all": "Tümünü genişlet",
+      "viewed": "Görüntülendi"
+    }
+  }
+}

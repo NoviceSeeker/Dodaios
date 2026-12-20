@@ -97,6 +97,7 @@ const EDITOR_LANGUAGE: Record<UiLanguage, string> = {
   es: "es-ES",
   pt: "pt-PT",
   zh: "zh-CN",
+  tr: "tr-TR",
 };
 
 /** Element types a board does not keep: they frame the web (see the plan's scene). */

@@ -1,0 +1,149 @@
+{
+  "learning_book": {
+    "title": "Öğrenme kitabı",
+    "loading": "Öğrenme defteri yükleniyor",
+    "view_all": "Tümünü görüntüle",
+    "show_less": "Daha az göster",
+    "earlier": "Önceki kayıtları göster",
+    "back": "Geri",
+    "empty_from": "{loop} kaynağından burada bir şey yok.",
+    "error": {
+      "load": "Öğrenme defteri yüklenemedi ({detail}). Dodaios'un çalıştığını kontrol edip tekrar deneyin.",
+      "retry": "Tekrar dene",
+      "action": "Bu işe yaramadı: {detail}"
+    },
+    "since": {
+      "first": "Şimdiye kadar: {learned} öğrenildi, {changed} değiştirildi",
+      "new": "{when} tarihinden beri: {learned} öğrenildi, {changed} değiştirildi",
+      "none": "{when} tarihinden beri yeni bir şey yok"
+    },
+    "head": {
+      "paused": "{loops} duraklatıldı",
+      "stopped": "{loops} durduruldu",
+      "unreadable": "{loops} okunamadı",
+      "unreadable_many": "{of} yerden {n} tanesi okunamadı"
+    },
+    "filter": {
+      "label": "Nerede öğrendiğine göre filtrele",
+      "all": "Tümü"
+    },
+    "loops": {
+      "title": "Nerede öğreniyor"
+    },
+    "loop": {
+      "memory": {
+        "name": "Bellek ve notlar",
+        "short": "Bellek"
+      }
+    },
+    "loop_state": {
+      "running": "Çalışıyor",
+      "paused": "Duraklatıldı",
+      "stopped": "Durduruldu",
+      "unreadable": "Okunamadı"
+    },
+    "loop_reason": {
+      "first_visit": "Henüz başlamadı",
+      "quiet_start": "Sessiz ilk günler",
+      "readonly": "Yalnızca gösterilen"
+    },
+    "control": {
+      "pause": "Duraklat",
+      "stop": "Durdur",
+      "resume": "Sürdür"
+    },
+    "track": {
+      "changed": {
+        "title": "Değişti",
+        "empty": "Henüz hiçbir şey değişmedi."
+      },
+      "learned": {
+        "title": "Öğrenilenler",
+        "empty": "Henüz öğrenilen bir şey yok."
+      }
+    },
+    "entry": {
+      "new": "Son bakışınızdan beri yeni",
+      "open": "{loop} içinde aç"
+    },
+    "field": {
+      "from": "Gönderen",
+      "expected": "Beklenen",
+      "seen": "Şimdiye kadar görülen"
+    },
+    "kind": {
+      "memory": "Bellek",
+      "note": "Not",
+      "lesson": "Ders",
+      "check": "Kontrol et",
+      "parameter": "Ayar",
+      "coding_policy": "Kodlama kuralı",
+      "skill": "Beceri",
+      "routine": "Rutin",
+      "agent": "Yardımcı",
+      "code": "Kod değişikliği",
+      "other": "Değiştir"
+    },
+    "state": {
+      "on_trial": "Denemede",
+      "in_effect": "Yürürlükte",
+      "taken_back": "Geri alındı",
+      "archived": "Arşivlendi",
+      "locked": "Kilitli"
+    },
+    "ended": {
+      "assistant": "Asistanın kendisi tarafından",
+      "person": "Sizin tarafınızdan"
+    },
+    "what": {
+      "coding_policy": "Kodlama ajanlarını yönlendirmek için bir kural"
+    },
+    "from": {
+      "quote": "şöyle dediniz: “{quote}”",
+      "project": "proje {project}",
+      "requests": "{n} isteğinizden",
+      "tasks": "{n} görevde ölçüldü",
+      "own_note": "bir araç başarısız olup sonraki çağrı çalıştıktan sonra yazıldı"
+    },
+    "expected": {
+      "none": "Önceden hiçbir şey belirtilmedi.",
+      "admitted": "İçeri girmesini sağlayanı korumak için: {proof}.",
+      "remembered": "Sonraki konuşmalarda elde bulunması için.",
+      "remembered_soul": "Bundan sonra nasıl konuştuğunu ve davrandığını şekillendirmek için.",
+      "recalled": "Sonraki bir görev aynı konuyla ilgili olduğunda kodlama ajanına verilmek üzere.",
+      "check": "{trigger} altında bir değişiklikten sonra çalışması için.",
+      "check_any": "Projedeki her değişiklikten sonra çalışması için."
+    },
+    "proof": {
+      "better": "onsuz olandan daha iyi, {n} görevde ölçüldü",
+      "worse": "onsuz olandan daha kötü, {n} görevde ölçüldü",
+      "unclear": "belirgin fark yok, {n} görevde ölçüldü",
+      "as_good": "daha az maliyetle aynı iyilikte, {n} görevde ölçüldü",
+      "pass": "{n} istekten {passed} tanesi geçti, onsuz {m} istekten {without}",
+      "pass_alone": "{n} istekten {passed} tanesi geçti",
+      "cost": "istek başına daha az maliyet, {n} istekte onsuz {m} isteğe karşı ölçüldü",
+      "p": "istek başına daha az düzeltme, {n} istekte onsuz {m} isteğe karşı ölçüldü",
+      "requests": "{n} istekte onsuz {m} isteğe karşı ölçüldü",
+      "none": "ölçülmedi"
+    },
+    "seen": {
+      "not_measured": "Ölçülmedi.",
+      "uses_none": "Henüz kullanılmadı.",
+      "runs_none": "Henüz çalıştırılmadı.",
+      "runs": "Geçen çalışmalar: {runs} içinden {passes}.",
+      "uses": "Şimdiye kadarki kullanım: {uses}.",
+      "outcomes": "{uses} kullanımdan {accepted} kabul, {corrected} düzeltme, {ignored} yok sayma.",
+      "held": "{n} başka görevde yine tuttu.",
+      "not_held": "{n} başka görevde tutmadı.",
+      "track": "İsteklerinizin {shown} tanesinde gösterildi. Geçen: {shown} içinden {through}.",
+      "track_few": "İsteklerinizin {shown} tanesinde gösterildi. Nasıl gittiğini söylemek için çok az ({min} altında)."
+    },
+    "action": {
+      "take_back": "Geri al",
+      "lock": "Kilitle",
+      "unlock": "Kilidi aç",
+      "named": "{action}: {what}",
+      "lock_effect": "Kilitli bir değişiklik olduğu gibi kalır: asistan onu kendiliğinden ne değiştirir ne de geri alır. Siz yine yapabilirsiniz."
+    }
+  }
+}

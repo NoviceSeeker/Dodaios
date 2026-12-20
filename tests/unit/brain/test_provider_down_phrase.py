@@ -51,7 +51,7 @@ class TestProviderDownPhrase:
         assert _provider_down_phrase("auto", 0) == _PROVIDER_DOWN_PHRASES["en"][0]
 
     def test_language_without_translations_falls_back_to_english(self) -> None:
-        assert _provider_down_phrase("tr", 1) == _PROVIDER_DOWN_PHRASES["en"][1]
+        assert _provider_down_phrase("it", 1) == _PROVIDER_DOWN_PHRASES["en"][1]
 
     @pytest.mark.parametrize("lang", ["de", "en", "es", "pt", "auto", "FR"])
     def test_phrase_is_voice_safe_no_provider_jargon(self, lang: str) -> None:
@@ -128,7 +128,7 @@ class TestCauseAwareProviderDownPhrase:
         from dodaios.brain.manager import _PROVIDER_DOWN_CAUSE_PHRASES
 
         for cause, table in _PROVIDER_DOWN_CAUSE_PHRASES.items():
-            assert set(table) == {"de", "en", "es", "pt"}, cause
+            assert set(table) == {"de", "en", "es", "pt", "tr"}, cause
 
     def test_cause_phrases_are_voice_safe(self) -> None:
         from dodaios.brain.manager import _PROVIDER_DOWN_CAUSE_PHRASES
@@ -151,7 +151,7 @@ class TestCauseAwareProviderDownPhrase:
     def test_language_without_translations_falls_back_to_english_cause_phrase(self) -> None:
         from dodaios.brain.manager import _PROVIDER_DOWN_CAUSE_PHRASES
 
-        got = _provider_down_phrase("tr", 0, "rate_limit")
+        got = _provider_down_phrase("it", 0, "rate_limit")
         assert got == _PROVIDER_DOWN_CAUSE_PHRASES["rate_limit"]["en"]
 
 

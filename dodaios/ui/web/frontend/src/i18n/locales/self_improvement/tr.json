@@ -1,0 +1,357 @@
+{
+  "self_improvement": {
+    "title": "Kendini geliştirme",
+    "subtitle": "Siz yokken asistan nasıl çalıştığında küçük değişiklikler dener. Bir değişikliği yalnızca kendi işinizden alınan görevlerdeki bir ölçüm işe yaradığını gösterirse tutar.",
+    "loading": "Ölçümler yükleniyor",
+    "stop": "Durdur",
+    "resume": "Sürdür",
+    "error": {
+      "unavailable": "Kendini geliştirme bu uygulamada çalışmıyor. Dodaios'u yeniden başlatın. Bu mesaj kalırsa nedeni uygulama günlüğünde yazar.",
+      "load": "Ölçümler yüklenemedi ({detail}). Dodaios'un çalıştığını kontrol edip tekrar deneyin.",
+      "retry": "Tekrar dene",
+      "action": "Bu işe yaramadı: {detail}"
+    },
+    "state": {
+      "running": "Çalışıyor",
+      "stopped": "Durduruldu",
+      "readonly": "Salt okunur",
+      "running_first": "Henüz hiçbir tur çalışmadı. İlki {minutes} dakika uzakta kaldığınızda başlar.",
+      "running_body": "Son tur {when} idi. Sonraki, {next} sonrasında, {minutes} dakika uzakta kaldığınızda gelir.",
+      "running_due": "Son tur {when} idi. Sonraki, bir dahaki sefere {minutes} dakika uzakta kaldığınızda gelir.",
+      "stopped_body": "Siz sürdürene kadar hiçbir şey denenmez, ölçülmez veya değiştirilmez. Zaten öğrendikleri yürürlükte kalır.",
+      "readonly_body": "Bu kayıtları uygulamanın daha yeni bir sürümü yazdı. Bu sürüm yalnızca gösterir ve hiçbir şeyi değiştirmez."
+    },
+    "empty": {
+      "title": "Henüz hiçbir şey ölçülmedi",
+      "body": "Kendini ölçmek için asistan önce siz yokken kendi belleğinizden ve mesajlarınızdan test görevleri oluşturur. Yeterince olduğunda kendini bunlarla kontrol eder ve bu sayfa daha iyi olup olmadığını, neyi değiştirdiğini ve her değişikliği neyin kanıtladığını gösterir."
+    },
+    "domain": {
+      "recall": {
+        "name": "Bellek",
+        "about": "Bir mesaj için doğru anı geliyor mu, gerekmediğinde de hiçbiri gelmiyor mu?"
+      },
+      "first_move": {
+        "name": "İlk hamle",
+        "about": "Asistan önce doğru araca başvuruyor mu ve başlamadan önce neyi üstlendiğini tek satırda söylüyor mu?",
+        "building": "Şimdiye kadar asistanla kendi sohbetlerinizden {n} test görevi. Karar vermeye yetecek kadar olduğunda ölçüm başlar: karar verilen kısımda {need}, şu anda {have} var.",
+        "no_tasks": "Bu alan için henüz sohbetlerinizden görev yok. Bunlar, olduğu gibi bıraktığınız cevaplardan ve siz düzelttikten sonra asistanın doğru yaptığı cevaplardan gelir."
+      },
+      "brief": {
+        "name": "Talimatlar",
+        "about": "Asistanın bir kodlama ajanı için yazdığı talimat, işin gerçekte ihtiyaç duyduğu dosyaları gösteriyor mu?",
+        "building": "Şimdiye kadar geçmiş kodlama işlerinizden {n} test görevi. Karar vermeye yetecek kadar olduğunda ölçüm başlar: karar verilen kısımda {need}, şu anda {have} var.",
+        "no_tasks": "Bu alan için henüz geçmiş kodlama işlerinizden görev yok. Bunlar bir kodlama ajanına yazdığınız isteklerden ve onlar için birleştirilen pull request'ten gelir.",
+        "cost_label": "Görev başına mesaj ve talimat",
+        "effect_shorter": "mesaj ve talimat {tokens} token daha kısa",
+        "effect_longer": "mesaj ve talimat {tokens} token daha uzun",
+        "range_unclear_cheaper": "Ölçüldüğü kadarıyla teslim edildiği kadar iyi: kalite farkı {low} ile {high} puan arasında ve buna sıfır dahil. Mesajı ve talimatı %{pct} daha kısa.",
+        "range_open_cheaper": "Daha fazla veya daha az görev çözüp çözmediği henüz kesin değil: gerçek fark {low} ile {high} puan arasında ve buna sıfır dahil. Mesajı ve talimatı %{pct} daha kısa."
+      }
+    },
+    "area": {
+      "unit": "puan",
+      "points": "{value} puan",
+      "badge_better": "kanıtlandı",
+      "badge_worse": "daha kötü",
+      "badge_unclear": "henüz kesin değil",
+      "meaning": "Asistanın şu anki haliyle teslim edildiği haline göre 100 test görevinden kaç tane fazla çözdüğü.",
+      "range_better": "Gerçek fark {low} ile {high} puan arasında, bu yüzden kazanç kesin.",
+      "range_worse": "Gerçek fark {low} ile {high} puan arasında: şu anki haliyle teslim edildiği halinden daha kötü yapıyor.",
+      "range_unclear": "Fark henüz kesin değil: gerçek değer {low} ile {high} puan arasında ve buna sıfır dahil.",
+      "held": "{names} için son karşılaştırma belirgin bir fark göstermedi. Sonraki, karar verilecek {need} görev olduğunda gelir; şu anda {have} var. O zamana kadar öğrenme turları mesajlarınızdaki ve anılarınızdaki yeniliklerden görevler oluşturur.",
+      "quoted": "“{title}”",
+      "scores_label": "Çözüldü",
+      "scores": "şimdi {now}, teslim edildiği gibi {shipped}, hiç öğrenmediği {n} görevde",
+      "part_needs_memory": "Anı gerekli",
+      "part_needs_none": "Anı gerekmez",
+      "part_scores": "şimdi {now}, teslim edildiği gibi {shipped} ({n} görev)",
+      "cost_label": "Mesaj başına istem",
+      "cost": "{before} → {after} token",
+      "cost_same": "{after} token, teslim edildiği gibi",
+      "waiting": "İşinizden {n} görev hazır. İlk ölçüm bir sonraki turla gelir.",
+      "no_tasks": "Bu alan için henüz işinizden görev yok, bu yüzden burada hiçbir şey ölçülmüyor.",
+      "quality_label": "Çözülen görevler",
+      "shorter": "daha kısa",
+      "range_unclear_cheaper": "Ölçüldüğü kadarıyla teslim edildiği kadar iyi: kalite farkı {low} ile {high} puan arasında ve buna sıfır dahil. İstemi %{pct} daha kısa.",
+      "range_open_cheaper": "Daha fazla veya daha az görev çözüp çözmediği henüz kesin değil: gerçek fark {low} ile {high} puan arasında ve buna sıfır dahil. İstemi %{pct} daha kısa.",
+      "building": "Şimdiye kadar kendi belleğinizden ve mesajlarınızdan {n} test görevi. Karar vermeye yetecek kadar olduğunda ölçüm başlar: karar verilen kısımda {need}, şu anda {have} var."
+    },
+    "curve": {
+      "title": "Tur tur avantaj",
+      "caption": "Puanlar, gerçek değerin bulunduğu aralıkla",
+      "few": "Eğri, bu alanı ölçen ikinci turdan sonra görünür.",
+      "update": "{version} sürümüne güncelleme",
+      "range_value": "{low} ile {high} arasında",
+      "col_night": "Yuvarlak",
+      "col_advantage": "Maddeler",
+      "col_range": "Aralık",
+      "col_tasks": "Görevler",
+      "col_app": "Uygulama sürümü",
+      "legend_line": "Ölçülen avantaj",
+      "legend_band": "Gerçek değerin aralığı",
+      "legend_update": "Uygulama güncellemesi"
+    },
+    "stack": {
+      "title": "Kendimde neleri değiştirdim",
+      "none": "Henüz bir şey yok. Her değer teslim edildiği gibi.",
+      "take_back": "Geri al",
+      "values": "{before} → {after}",
+      "since": "{when} itibarıyla",
+      "held": "{n} görevde yine tuttu",
+      "kinds": "Üç tür değişiklik: ayarlayıp görevlerde kanıtladığı değerler, isteklerinizin yarısında kanıtlanan kodlama ajanlarını yönlendirme şekli ve kendine yazdığı, yürürlükte olan ama henüz ölçülmemiş notlar.",
+      "note_title": "Kendine yazdığı bir not",
+      "note_gone": "Bu not bellekten gitti.",
+      "not_measured": "henüz ölçülmedi"
+    },
+    "locks": {
+      "title": "Sizin tarafınızdan kilitlendi",
+      "effect": "Asistan bunu kendiliğinden değiştirmez ve geri almaz. Siz yine yapabilirsiniz.",
+      "lock": "Kilitle",
+      "unlock": "Kilidi aç",
+      "lock_named": "Kilitle: {lock}",
+      "unlock_named": "Kilidi aç: {lock}",
+      "locked_label": "Kilitli",
+      "policy": "Kodlama ajanlarının nasıl yönlendirildiği {where}",
+      "since": "{when} kilitlendi",
+      "gone": "Şu anda burada değiştirilecek bir şey yok. Kilit siz kaldırana kadar kalır.",
+      "unreadable": "Kilitlerinizin listesi okunamıyor. Okunabilene kadar asistan kilitlenebilecek hiçbir şeyi değiştirmez ve hiçbir şey kilitlenemez veya kilidi açılamaz."
+    },
+    "state_word": {
+      "proposed": "Bekliyor",
+      "trial": "Denemede",
+      "live": "Tutuldu",
+      "reverted": "Geri alındı",
+      "blocked": "Reddedildi"
+    },
+    "effect": {
+      "better": "{n} görevde {diff} puan ({low} ile {high} arasında)",
+      "worse": "{n} görevde {diff} puan ({low} ile {high} arasında), daha kötü",
+      "unclear": "{n} görevde belirgin fark yok ({low} ile {high} arasında)",
+      "as_good": "{n} görevde aynı iyilikte",
+      "shorter": "istem {tokens} token daha kısa",
+      "longer": "istem {tokens} token daha uzun",
+      "none": "ölçülmedi"
+    },
+    "detail": {
+      "close": "Kapat",
+      "shipped": "Teslim edildiği gibi: {value}",
+      "what": "Neyi ayarlıyor",
+      "admitted": "Neden kabul edildi",
+      "checked": "Yeniden kontrol edildi",
+      "not_checked": "Henüz yeniden kontrol edilmedi. Bunu bir sonraki tur yapar.",
+      "admitted_on": "Karar vermek için ayrılan {n} görevde ölçüldü, {when}.",
+      "checked_on": "Hiçbir değişikliğe karar verilmeyen {n} görevde ölçüldü, {when}.",
+      "proposed_by": "Öneren",
+      "dates": "Tarihler",
+      "date_admitted": "Kabul edildi: {date}",
+      "date_since": "Şu tarihten beri yürürlükte: {date}",
+      "date_checked": "Son kontrol: {date}",
+      "measurement": "Ölçüm",
+      "note_unmeasured": "Henüz ölçülmedi: bu notun yardımcı olup olmadığını henüz hiçbir şey söyleyemez. Siz geri alana kadar yürürlükte."
+    },
+    "author": {
+      "tuner": "Alıştırma görevlerinde yakın değerleri deneyen ayarlayıcı",
+      "owner": "Siz",
+      "memory-learner": "Bir araç başarısız olup sonraki çağrı çalıştıktan sonra asistan",
+      "rsi-selector": "Kodlama isteklerinizin yarısında her seferinde bir değişiklik deneyen yönlendirme öğrenicisi",
+      "lines": "Mesajlarınızı kalıcı satırlarından biri olmadan alıştırma görevlerinde deneyen satır öğrenicisi"
+    },
+    "nights": {
+      "title": "Son turlar",
+      "paused": "Durduruldu: hiçbir şey yapılmadı.",
+      "updated": "Uygulama {from} sürümünden {to} sürümüne güncellendi. Öğrenilen her şey yeniden kontrol edildi.",
+      "checked": "{title} kontrol edildi: {outcome}, {effect}.",
+      "checked_bare": "{title} kontrol edildi: {outcome}.",
+      "holding_one": "Yürürlükteki 1 değişiklik hâlâ tutuyor.",
+      "holding_other": "Yürürlükteki {count} değişiklik hâlâ tutuyor.",
+      "proposed": "{title} önerildi: {from} → {to}.",
+      "decided": "{title} ölçüldü: {outcome}, {effect}.",
+      "decided_bare": "{title} ölçüldü: {outcome}.",
+      "measured": "{area} alanında avantaj: {n} görevde {points} puan.",
+      "idle": "Baktı ve henüz ölçülecek bir şey bulamadı.",
+      "show_one": "1 önceki turu göster",
+      "show_other": "{count} önceki turu göster",
+      "hide": "Daha az göster",
+      "built_one": "Kendi belleğinizden ve mesajlarınızdan 1 test görevi oluşturuldu.",
+      "built_other": "Kendi belleğinizden ve mesajlarınızdan {count} test görevi oluşturuldu.",
+      "erased_one": "Artık olmayan bir anıyla ilgili 1 görev silindi.",
+      "erased_other": "Artık olmayan anılarla ilgili {count} görev silindi.",
+      "stored_one": "Geçmiş kodlama işlerinizden 1 görev saklandı.",
+      "stored_other": "Geçmiş kodlama işlerinizden {count} görev saklandı.",
+      "deferred": "Sorulabilecek model yoktu, bu yüzden görev oluşturulmadı.",
+      "spent": "Model çağrıları: {calls}, bir kullanım penceresinin yaklaşık %{share} kadarı.",
+      "spent_unread": "Model çağrıları: {calls}, sabit sınırlar içinde (planın kullanımı okunamadı)."
+    },
+    "outcome": {
+      "admitted": "denemeye kabul edildi",
+      "declined": "reddedildi",
+      "waiting": "daha fazla görev bekliyor",
+      "kept": "tutuldu",
+      "taken_back": "geri alındı"
+    },
+    "candidates": {
+      "title": "Ölçülmeyi bekliyor",
+      "row": "{when} önerildi, karar vermeye yetecek yeni görev olana kadar bekliyor"
+    },
+    "resting": {
+      "title": "Bir güncellemeden sonra dinleniyor",
+      "restale": "Hâlâ yürürlükte. Karşısında öğrenildiği teslim edilmiş değer bir güncellemeyle değişti, bu yüzden önce yeniden ölçülüyor.",
+      "dormant": "Etkisiz dinleniyor, çünkü bu sürüm onu kullanamıyor. Bir sürüm kullanabildiği anda yeniden uygulanır."
+    },
+    "how": {
+      "title": "Nasıl çalışır",
+      "practise_title": "Alıştırma",
+      "practise_body": "Görevlerin bir kısmında başka değerler dener.",
+      "decide_title": "Karar",
+      "decide_body": "Bir değişiklik yalnızca hiç alıştırma yapmadığı görevlerde kendini kanıtladığında girer.",
+      "check_title": "Kontrole devam",
+      "check_body": "Sonraki turlar her değişikliği başka görevlerde yeniden kontrol eder ve artık yardımcı olmayanı geri alır.",
+      "limits": "Bir öğrenme turu, bilgisayardan {minutes} dakika uzak kaldığınızda, en fazla {hours} saatte bir kez, günün herhangi bir saatinde çalışır. Ayarlar'da \"Kapattıktan sonra ajanları çalışır tut\" açık olduğu sürece uygulamanın penceresi kapalıyken de çalışır.",
+      "models": "Test görevleri oluşturmak yalnızca ölçümlerde hâlâ görev eksikken bir modele sorar: karar vermeye yetecek kadar olana veya oluşturulacak yeni bir şey kalmayana kadar.",
+      "measure_no_model": "Kendini ölçmek hiçbir modele sormaz.",
+      "measure_first_move": "İlk hamleyi ve talimatları ölçmek, turun karşılaştırmaları bitene kadar önceki isteklerinizi asistanın kendi planında yeniden oynatır.",
+      "privacy": "Bunun için kullanılan anılar ve mesajlar yalnızca asistanın zaten cevap verdiği sağlayıcıya gider. Hassas olarak işaretlenen anılar asla gönderilmez.",
+      "budget": "Her çağrı asistanın kendi aboneliğinde veya yerel bir modelde çalışır, asla token başına faturalanan bir anahtarda değil. Planınızın bir kullanım penceresi %{full} dolu iken hiçbir çağrı başlamaz ve bir tur bir pencerenin en fazla %{share} kadarını kullanır.",
+      "fallback": "Planın kullanımı okunamadığında, örneğin yerel bir modelle, bunun yerine sabit sınırlar geçerlidir: görev oluşturmak için tur başına {calls} çağrı (ilk turlarda {ramp}) ve {replays} yeniden oynatma. Hiçbir tur bir türden {ceiling} çağrıdan fazlasını yapmaz.",
+      "last_round": "Son turdaki model çağrıları: {calls}, bir kullanım penceresinin yaklaşık %{share} kadarı.",
+      "last_round_unread": "Son turdaki model çağrıları: {calls}. Planın kullanımı okunamadı, bu yüzden sabit sınırlar uygulandı."
+    },
+    "param": {
+      "recall_entity_boost": {
+        "title": "Bir anıdaki adların ağırlığı",
+        "about": "Bir anı mesajdaki bir kişiyi veya şeyi andığında ne kadar yükselir."
+      },
+      "recall_pinned_boost": {
+        "title": "Sabitlenmiş anıların ağırlığı",
+        "about": "Sabitlenmiş bir anı bir aramada ne kadar yükselir."
+      },
+      "recall_recency_floor": {
+        "title": "Eski anıların ağırlığı",
+        "about": "Çok eski bir anının ne kadar ağırlık koruduğu. 1'de yaş önemli değildir."
+      },
+      "recall_recency_days": {
+        "title": "Anılar ne kadar hızlı eskir",
+        "about": "Bir anının tazeliğinin kaç gün içinde solduğu."
+      },
+      "recall_fetch_factor": {
+        "title": "Bir bellek aramasının genişliği",
+        "about": "Bir aramanın kaç adayı sıraladığı, döndürdüğü sayının katı olarak."
+      },
+      "recall_turn_limit": {
+        "title": "Mesaj başına anı",
+        "about": "Bir mesajın getirebileceği en fazla anı."
+      },
+      "recall_turn_max_chars": {
+        "title": "Mesaj başına anılar için alan",
+        "about": "Bir mesajın anılarının istemde kaplayabileceği en fazla karakter."
+      },
+      "recall_relative_floor": {
+        "title": "En iyi isabete yakınlık",
+        "about": "Bir anının gösterilmesi için en iyi isabete ne kadar yakın puan alması gerektiği."
+      },
+      "recall_min_score": {
+        "title": "Bir anı için en düşük eşleşme",
+        "about": "Bir anının gösterilmeden önce ne kadar iyi eşleşmesi gerektiği. 0'da her eşleşme gösterilir."
+      },
+      "recall_lesson_base": {
+        "title": "Bir dersin başlangıç sırası",
+        "about": "Uygun bir dersin, kendi uyumu sayılmadan önce en iyi arama isabetine göre nerede sıralandığı."
+      },
+      "recall_lesson_cap": {
+        "title": "Bir dersin en yüksek sırası",
+        "about": "Bir dersin en iyi arama isabetinin en fazla ne kadar üstünde sıralanabileceği."
+      },
+      "lessons_recall_threshold": {
+        "title": "Bir ders için gereken uyum",
+        "about": "Dersin gelmesi için bir mesajın dersin kelimelerinden kaç tanesini paylaşması gerektiği."
+      },
+      "lessons_recall_limit": {
+        "title": "Mesaj başına ders",
+        "about": "Bir mesajın getirebileceği en fazla ders."
+      },
+      "lead_first_line": {
+        "title": "Araçtan önce açılış satırı",
+        "about": "Her mesajınızın yanında: bir araç kullanmadan önce görevi üstlenen kısa bir satır yaz."
+      },
+      "lead_brief_line": {
+        "title": "Talimat satırının ifadesi",
+        "about": "Her mesajınızın yanında: asistandan bir kodlama ajanına talimat vermeden önce dosyalara nasıl bakması istendiği."
+      }
+    },
+    "daily": {
+      "title": "Günlük kullanımda",
+      "summary": "Son {weeks} haftadaki {n} isteğinizin {pct} kadarı düzeltme, tekrar veya durdurma olmadan geçti.",
+      "caveat": "Bu, neyin neden olduğunu değil ne olduğunu gösterir: bir haftanın istekleri bir sonrakininkilerle aynı değildir. Yukarıdaki ölçülen alanlar benzeri benzerle karşılaştırır.",
+      "col_week": "Hafta",
+      "col_requests": "İstekler",
+      "col_through": "Geçti",
+      "week_of": "{date} tarihinden itibaren",
+      "unrated": "rakam yok"
+    },
+    "track": {
+      "title": "İsteklerinizde",
+      "none": "{date} tarihinden beri isteklerinizin hiçbirinde gösterilmedi.",
+      "few": "{date} tarihinden beri isteklerinizin {n} tanesinde gösterildi. Nasıl gittikleri {min} istekten itibaren gösterilir.",
+      "shown": "{date} tarihinden beri isteklerinizin {n} tanesinde gösterildi: {through} tanesi geçti ({pct}); onsuz {m} istekten {other_pct}.",
+      "shown_alone": "{date} tarihinden beri isteklerinizin {n} tanesinde gösterildi: {through} tanesi geçti ({pct}); karşılaştırmak için onsuz çok az istek var ({m}).",
+      "caveat": "Bu, neyin neden olduğunu değil ne olduğunu gösterir: bir not, bir istek konusuyla ilgili olduğunda gelir, bu yüzden o istekler diğerleri gibi değildir ve buna göre hiçbir şeye karar verilmez.",
+      "row": "isteklerinizin {n} tanesinde gösterildi"
+    },
+    "policy": {
+      "sentence": "{what}, {where}",
+      "where": "{harness} içinde {model} ile {area} işi için",
+      "default_model": "varsayılan model",
+      "hold": "Kontrolleri bekler ve düzeltme ister",
+      "release": "Kontrolleri beklemeyi bırakır",
+      "no_fixes": "Düzeltme istemez",
+      "fewer_fixes_one": "En fazla bir düzeltme ister",
+      "fewer_fixes_other": "En fazla {n} düzeltme ister",
+      "shorter_wait": "Kontroller için en fazla {minutes} dakika bekler",
+      "brief_line": "İlk talimata bir satır ekler",
+      "other": "Kodlama ajanlarının yönlendirilme şeklini değiştirir",
+      "on_trial": "{when} tarihinden beri isteklerinizin yarısında denemede",
+      "claim_pass": "yalnızca açıkça daha fazla istek geçerse tutulur",
+      "claim_cost": "yalnızca daha az maliyetliyse ve hiçbir şey kötüleşmezse tutulur",
+      "claim_p": "yalnızca daha az düzeltme gerekirse ve hiçbir şey kötüleşmezse tutulur",
+      "proof_pass": "{n} istekten {with} tanesi geçti, onsuz {m} istekten {without} (en az {low} puan)",
+      "proof_cost": "İstek başına maliyet ve sürede {diff} daha az, {n} istekte onsuz {m} isteğe karşı (en az {low} daha az)",
+      "proof_p": "İstek başına {diff} daha az düzeltme, {n} istekte onsuz {m} isteğe karşı (en az {low} daha az)",
+      "measured_on": "İsteklerinizin {n} tanesinde onunla ve {m} tanesinde onsuz ölçüldü, {when}.",
+      "about": "Dodaios'un bu tür iş, bu model ve bu kodlama aracı için kodlama işini ajanlara nasıl devrettiği: cevabının kontrolleri bekleyip beklemediği, kaç düzeltme istediği ve ilk talimatın ne dediği. İsteklerinizin yarısında denendi ve diğer yarısıyla karşılaştırıldı.",
+      "probation": "Gözetim altında: altında bir kontrolü zayıflatan ilk çalışma onu kendiliğinden geri alır."
+    },
+    "coding_area": {
+      "backend": "arka uç",
+      "frontend": "ön uç",
+      "testing": "test",
+      "database": "veritabanı",
+      "infra_ci": "altyapı ve CI",
+      "docs": "belgelendirme",
+      "other": "diğer",
+      "refactoring": "yeniden düzenleme",
+      "multi_repo": "çoklu depo"
+    },
+    "line": {
+      "lead_first_line": {
+        "off": "Mesajlarınızın yanındaki, ilk araçtan önce kısa bir açılış satırı isteyen satır kaldırıldı.",
+        "on": "Mesajlarınızın yanındaki, ilk araçtan önce kısa bir açılış satırı isteyen satır geri kondu."
+      },
+      "lead_brief_line": {
+        "v0": "Mesajlarınızın yanındaki, bir kodlama ajanına nasıl talimat verileceğini söyleyen satırın teslim edilen ifadesi geri kondu.",
+        "v1": "Mesajlarınızın yanındaki satır artık bir kodlama ajanına talimat vermeden önce dosyalara bakmayı daha az kelimeyle istiyor.",
+        "v2": "Mesajlarınızın yanındaki satır artık bir kodlama ajanına talimat vermeden önce dosyalara bakmayı istemiyor."
+      }
+    },
+    "value": {
+      "on": "açık",
+      "off": "kapalı"
+    },
+    "wording": {
+      "lead_brief_line": {
+        "v0": "teslim edildiği gibi",
+        "v1": "daha kısa bakma",
+        "v2": "bakma yok"
+      }
+    }
+  }
+}
