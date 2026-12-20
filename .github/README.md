@@ -7,7 +7,7 @@
 <p>
   <a href="#neler-farklı">Neler farklı</a> ·
   <a href="#durum">Durum</a> ·
-  <a href="#kaynaktan-çalıştırma-windows">Kaynaktan çalıştırma</a> ·
+  <a href="#kurulum-windows">Kurulum</a> ·
   <a href="#model-yönlendirici-omniroute--9router">Model yönlendirici</a> ·
   <a href="#güncel-tutma">Güncel tutma</a> ·
   <a href="#lisans-ve-kaynak">Lisans</a>
@@ -33,34 +33,41 @@
 ## Durum
 
 - Ön yüz tip denetimi ve testleri (577 test) ile arka uç dil testleri geçiyor.
-- **Henüz kurulum dosyası (Setup.exe) yok.** Uygulama şimdilik kaynaktan çalıştırılır.
-- Bu daldan derlenen uygulama Windows'ta henüz uçtan uca denenmedi; sorun görürseniz
+- Windows kurulum dosyası var (aşağıda). Kurulum adımları deneme modunda baştan sona doğrulandı;
+  gerçek bir kurulumla uygulamanın uçtan uca çalışması henüz denenmedi. Sorun görürseniz
   [Issues](https://github.com/NoviceSeeker/Dodaios/issues) bölümüne yazın.
 - Çeviriler büyük ölçüde makine destekli yapıldı; yer yer daha doğal bir ifade gerekebilir.
 
-## Kaynaktan çalıştırma (Windows)
+## Kurulum (Windows)
 
-Gerekenler: Git, Node.js 20+ ve Python 3.11–3.14 (3.15 desteklenmez).
+1. **[Dodaios-Turkce-Kurulum.cmd](https://github.com/NoviceSeeker/Dodaios/releases/download/kurulum-1/Dodaios-Turkce-Kurulum.cmd)**
+   dosyasını indirin ve çift tıklayın. Windows "tanınmayan uygulama" uyarısı gösterirse
+   "Ek bilgi > Yine de çalıştır" deyin.
+2. Kurulum, resmî Dodaios kurulum programını bu çatalın `turkce` dalı için çalıştırır: kodu
+   `%USERPROFILE%\.dodaios` klasörüne indirir, Python paketlerini kurar, arayüzü derler ve
+   Başlat menüsüne "Dodaios" kısayolunu ekler. İlk kurulum 10-30 dakika sürebilir.
+3. Uygulama açılınca **Ayarlar > Diller**'den **Türkçe**'yi seçin.
+
+Gerekenler: Git, Node.js 20+ ve Python 3.11-3.14. Bilgisayarınızda yalnızca Python 3.15 varsa
+önce `winget install Python.Python.3.13` ile 3.13 kurun; kurulum dosyası uygun sürümü kendisi bulur.
+
+- **Güncelleme:** Aynı kurulum dosyasını tekrar çalıştırın. Uygulama, güncellemeleri resmî
+  İngilizce sürüm yerine bu çataldan bekleyecek şekilde ayarlanır.
+- **Kaldırma (PowerShell):** `& "$env:USERPROFILE\.dodaios\install\uninstall.ps1"`, ardından
+  isterseniz `[Environment]::SetEnvironmentVariable('JARVIS_OFFICIAL_REPO_SLUG', $null, 'User')`.
+
+<details>
+<summary>Geliştiriciler için: kaynaktan çalıştırma</summary>
 
 ```powershell
 git clone -b turkce https://github.com/NoviceSeeker/Dodaios.git dodaios-turkce
 cd dodaios-turkce
-
-# Python ortamı ve paketler
 py -3.13 -m venv .venv
 .venv\Scripts\python scripts\pip_install.py -e ".[full]"
-
-# Arayüzü derle
-cd dodaios\ui\web\frontend
-npm.cmd ci
-npm.cmd run build
-cd ..\..\..\..
-
-# Uygulamayı aç
+cd dodaios\ui\web\frontend; npm.cmd ci; npm.cmd run build; cd ..\..\..\..
 .\run.bat
 ```
-
-Açıldıktan sonra **Ayarlar > Diller**'den **Türkçe**'yi seçin.
+</details>
 
 ## OpenCode
 
