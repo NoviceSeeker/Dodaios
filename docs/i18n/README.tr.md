@@ -20,6 +20,8 @@
 
 ## Kurulum
 
+> **Not:** Aşağıdaki komutlar resmî Dodaios'u (İngilizce) kurar. Türkçe çatalı çalıştırmak için deponun ana sayfasındaki adımları izleyin: [.github/README.md](https://github.com/NoviceSeeker/Dodaios/blob/turkce/.github/README.md)
+
 macOS ve Linux:
 
 ```bash
