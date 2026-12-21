@@ -1,7 +1,7 @@
 # Coding-agent marks
 
 The marks of the terminal coding agents a workspace pane can run (Claude Code,
-Codex, Cursor, Grok Build, Kimi, OpenCode, Z.ai), bundled so a pane header, an
+Codex, Cursor, Grok Build, Kimi, OpenCode, OpenCodex, Z.ai), bundled so a pane header, an
 agent picker, the thread list and the tool chips render offline. A coding agent
 with a product mark of its own (the Claude Code mascot, the Codex tile) shows that
 mark, not its vendor's company logo. Agents without one (Antigravity, DeepSeek)
@@ -33,4 +33,5 @@ want it removed, open an issue and it will be taken out.
 | grok-build | lobehub/lobe-icons, `@lobehub/icons-static-svg` 1.102.0 `icons/grok.svg` (root width/height/style dropped) | MIT | mono | 2026-11-14 |
 | kimi | simple-icons 16.30.0 `icons/kimi.svg` (byte-for-byte) | CC0-1.0 | mono | 2026-10-27 |
 | opencode | lobehub/lobe-icons, `@lobehub/icons-static-svg` 1.102.0 `icons/opencode.svg` (root width/height/style dropped) | MIT | mono | 2026-11-14 |
+| opencodex | lidge-jun/opencodex (MIT) commit 552d1736, `desktop/src-tauri/icons/icon.svg`: the project's own app icon, its mark on its own dark plate (root width/height dropped) | MIT | colour | 2026-12-21 |
 | zai | lobehub/lobe-icons, `@lobehub/icons-static-svg` 1.101.0 `icons/zai.svg` (root width/height/style dropped) | MIT | mono | 2026-10-27 |

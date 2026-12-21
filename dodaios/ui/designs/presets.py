@@ -90,6 +90,50 @@ _PRESETS: tuple[dict[str, Any], ...] = (
         },
         "background": {"style": "none", "colors": [], "speed": "slow", "strength": 0.5},
     },
+    # Turkish-fork additions (NoviceSeeker/Dodaios, "turkce" branch): four looks drawn
+    # from the fork's theme sketches. Data only, like the presets above.
+    {
+        "id": "nebula",
+        "name": "Nebula",
+        "description": "Lacivert-mor gece odası, mor vurgu ve arkada yavaşça gezinen yumuşak bir parıltı.",
+        "dark": {"background": "#0b1026", "foreground": "#e8ebff", "accent": "#8b7cf6"},
+        "light": {"background": "#f4f5fd", "foreground": "#141a3a", "accent": "#5b4bd6"},
+        "background": {
+            "style": "glow",
+            "colors": ["#2b2f8f", "#4b2a8a", "#1f4fa0"],
+            "speed": "slow",
+            "strength": 0.5,
+        },
+    },
+    {
+        "id": "izgara",
+        "name": "Izgara",
+        "description": "Terminal yeşili: neredeyse siyah oda, yeşil vurgu, hareketsiz ve sade.",
+        "dark": {"background": "#05080a", "foreground": "#d7f5e6", "accent": "#39d98a"},
+        "light": {"background": "#f2f8f4", "foreground": "#0c2418", "accent": "#16794a"},
+        "background": {"style": "none", "colors": [], "speed": "slow", "strength": 0.5},
+    },
+    {
+        "id": "aurora",
+        "name": "Aurora",
+        "description": "Kuzey ışığı: koyu çivit oda, mor ve mavi tonlarında yavaşça dönen bir renk geçişi.",
+        "dark": {"background": "#070b1f", "foreground": "#eef0ff", "accent": "#a78bfa"},
+        "light": {"background": "#f6f5fe", "foreground": "#17163a", "accent": "#6d4fd8"},
+        "background": {
+            "style": "gradient",
+            "colors": ["#4c2a8f", "#1f4fa0", "#2a6f9f"],
+            "speed": "slow",
+            "strength": 0.45,
+        },
+    },
+    {
+        "id": "pro-siyah",
+        "name": "Pro Siyah",
+        "description": "Sade siyah, camgöbeği vurgu, keskin çizgiler; uzun kod incelemeleri için hareketsiz.",
+        "dark": {"background": "#0a0a0b", "foreground": "#f1f2f3", "accent": "#2dd4bf"},
+        "light": {"background": "#f7f8f8", "foreground": "#101213", "accent": "#0f766e"},
+        "background": {"style": "none", "colors": [], "speed": "slow", "strength": 0.5},
+    },
 )
 
 

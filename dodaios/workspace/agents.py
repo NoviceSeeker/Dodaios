@@ -626,10 +626,13 @@ _AGENTS: dict[str, WorkspaceAgent] = {
     "opencodex": make_cli_agent(
         "opencodex",
         "OpenCodex",
-        binary="opencodex",
-        npm_package="@bitkyc08/opencodex",
+        binary="ocx",
         homepage="https://github.com/lidge-jun/opencodex",
-        description="Open-source terminal coding agent (also starts as `ocx`).",
+        description="Open-source terminal coding agent (command: `ocx`).",
+        # No one-click npm install: OpenCodex needs `npm install -g --allow-scripts=bun`,
+        # and a plain `npm install -g` that blocks install scripts leaves its bundled
+        # runtime out. The Windows .msi and the CLI steps live on its install page.
+        install=InstallMethods(manual_url="https://opencodex.me/getting-started/installation/"),
         needs_trust=False,
         file_reference="at",
         instruction_filename="AGENTS.md",

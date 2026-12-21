@@ -12,6 +12,7 @@ import cursorLogo from "@/assets/agents/cursor.svg?url";
 import grokBuildLogo from "@/assets/agents/grok-build.svg?url";
 import kimiLogo from "@/assets/agents/kimi.svg?url";
 import opencodeLogo from "@/assets/agents/opencode.svg?url";
+import opencodexLogo from "@/assets/agents/opencodex.svg?url";
 import zaiLogo from "@/assets/agents/zai.svg?url";
 
 /**
@@ -51,6 +52,7 @@ const AGENT_LOGOS: Record<string, LogoAsset> = {
   "grok-build": { url: grokBuildLogo, ground: "ink" },
   kimi: { url: kimiLogo, ground: "ink" },
   opencode: { url: opencodeLogo, ground: "ink" },
+  opencodex: { url: opencodexLogo, ground: "any" },
 };
 
 /**
