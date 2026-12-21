@@ -26,7 +26,8 @@
 | Arayüz dili | Ayarlar > Diller'de ve ilk kurulum sihirbazında **Türkçe** seçilebilir. 18.630 arayüz metninin 18.334'ü (%98) çevrildi; ana projeye sonradan eklenen metinler İngilizce görünür. |
 | Sistem cümleleri | Asistanın hata, durum ve sesli bildirim cümlelerinin tamamı (514) Türkçe. Türkçe konuşulduğunda bu mesajlar da Türkçe gelir. |
 | Dil algılama | Kısa Türkçe cevaplarda ("tamam", "ok") konuşma dili artık İngilizceye kaymaz. |
-| Kodlama ajanları | **Freebuff** (ücretsiz) ve **OpenCodex** ajan listesine eklendi. **OpenCode** ana projede zaten hem kodlama ajanı hem model sağlayıcısı olarak var. |
+| Kodlama ajanları | **Freebuff** (ücretsiz) ve **OpenCodex** ajan listesine eklendi; OpenCodex kendi logosuyla görünür. **OpenCode** ana projede zaten hem kodlama ajanı hem model sağlayıcısı olarak var. |
+| Tasarımlar | Ayarlar > Tasarımlar'a dört hazır görünüm eklendi: **Nebula** (lacivert-mor, parıltı), **Izgara** (terminal yeşili), **Aurora** (mor-mavi renk geçişi), **Pro Siyah** (sade siyah, camgöbeği). Her birinin koyu ve açık hâli var; Dodaios'un kendi görünümü varsayılan kalır. |
 | Model yönlendirici | **OmniRoute** veya **9router**, "Yerel sunucu (OpenAI uyumlu)" kartıyla `http://localhost:20128/v1` adresinden bağlanır. Bkz. [Model yönlendirici](#model-yönlendirici-omniroute--9router). |
 | Yardımcı betikler | `scripts/turkce-guncelle.ps1`: çatalı ana projeyle günceller. `scripts/translate_locale.py`: eksik çevirileri kendi modelinizle tamamlar. |
 
@@ -77,6 +78,16 @@ OpenCode, ana Dodaios'ta zaten tanımlıdır; ek kurulum gerekmez:
   `npm i -g opencode-ai` ile kurmayı önerir.
 - **Model sağlayıcısı:** API Anahtarları > OpenCode kartı. Giriş `opencode auth login` ile yapılır;
   giriş yapılmazsa OpenCode'un ücretsiz modelleri kullanılır. Dodaios'ta anahtar saklanmaz.
+
+## Ajan kurulumları
+
+| Ajan | Nasıl kurulur |
+|---|---|
+| Freebuff | Dodaios'taki **Kur** düğmesi (`npm install -g freebuff`). Freebuff'ın resmî logosu olmadığı için baş harfiyle görünür. |
+| OpenCodex | Dodaios kurulum sayfasını açar: [opencodex.me](https://opencodex.me/getting-started/installation/). Windows için .msi dosyası en kolayıdır. Komut adı `ocx`. Tek tıkla npm kurulumu bilerek yok: OpenCodex `--allow-scripts=bun` ister, düz `npm install -g` eksik kurar. |
+| OpenCode | Dodaios'taki **Kur** düğmesi (`npm i -g opencode-ai`). |
+
+Hiçbir ajan kendiliğinden kurulmaz; Dodaios sadece siz istediğinizde kurar.
 
 ## Model yönlendirici (OmniRoute / 9router)
 
