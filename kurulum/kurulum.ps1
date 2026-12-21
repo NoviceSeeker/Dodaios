@@ -23,6 +23,9 @@ function Get-PythonVersion([string]$exe) {
 }
 
 function Find-CompatiblePython {
+    # A probe that finds nothing writes to stderr; Windows PowerShell 5.1 turns that into a
+    # terminating error under 'Stop', so the search runs with 'Continue' (this scope only).
+    $ErrorActionPreference = 'Continue'
     $candidates = @()
     if ($env:JARVIS_PYTHON) { $candidates += $env:JARVIS_PYTHON }
     $py = Get-Command py -ErrorAction SilentlyContinue
