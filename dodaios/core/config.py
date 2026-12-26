@@ -1447,7 +1447,7 @@ class UIConfig(BaseModel):
     sound_effects: bool = True
     # Interface language of the whole app; stored in the backend so a voice command or the Control
     # API can switch the open UI live. Distinct from brain.reply_language.
-    language: Literal["en", "de", "es", "pt", "zh"] = "en"
+    language: Literal["en", "de", "es", "pt", "zh", "tr"] = "en"
     # Colour theme: "dark" (default), "light" or "system". Persisted here so the choice survives a
     # cleared web store and the native window frame is painted before the web view loads
     # (dodaios/ui/shell/window.py).
